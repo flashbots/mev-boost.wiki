@@ -42,24 +42,6 @@ https://github.com/flashbots/mev-boost/blob/main/lib/service.go#L190
 
 would the consensus be verifying this too?
 
-```mermaid
-sequenceDiagram
-    Title: Block Proposal
-    consensus-->+mev_boost: engine_forkchoiceUpdatedV1
-    mev_boost->>-relays: engine_forkchoiceUpdatedV1
-    Note over consensus: wait for allocated slot
-    consensus->>+mev_boost: builder_getPayloadHeaderV1
-    mev_boost->>relays: relay_getPayloadHeaderV1
-    Note over mev_boost: select most valuable payload
-    mev_boost-->>-consensus: builder_getPayloadHeaderV1 response
-    Note over consensus: sign the block
-    consensus->>+mev_boost: builder_proposeBlindedBlockV1
-    Note over mev_boost: identify payload source
-    mev_boost->>relays: relay_proposeBlindedBlockV1
-    Note over relays: validate signature
-    relays-->>mev_boost: relay_proposeBlindedBlockV1 response
-    mev_boost-->>-consensus: builder_proposeBlindedBlockV1 response
-```
 
 ## Required client modifications
 
