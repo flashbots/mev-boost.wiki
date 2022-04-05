@@ -1,0 +1,25 @@
+# Geth
+
+```
+sudo apt install git make gcc 
+wget https://go.dev/dl/go1.18.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.18.linux-amd64.tar.gz 
+export PATH=$PATH:/usr/local/go/bin
+echo 'PATH="$PATH:/usr/local/go/bin"' >> ~/.profile
+git clone -b merge-kiln-v2 https://github.com/MariusVanDerWijden/go-ethereum.git
+cd go-ethereum 
+make geth
+sudo cp ./build/bin/geth /usr/local/bin
+```
+
+# Nethermind
+
+```
+wget https://packages.microsoft.com/config/ubuntu/20.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
+sudo dpkg -i packages-microsoft-prod.deb
+sudo apt-get update
+sudo apt-get install dotnet-sdk-6.0 dotnet-runtime-6.0 libsnappy-dev libc6-dev libc6
+git clone --recursive -b kiln https://github.com/NethermindEth/nethermind.git
+cd nethermind/src/Nethermind
+dotnet build Nethermind.sln -c Release
+```
