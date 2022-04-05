@@ -55,4 +55,5 @@ sudo apt install cmake libclang-dev
 git clone -b unstable https://github.com/sigp/lighthouse.git
 cd lighthouse
 make
+sudo cp ~/.cargo/bin/lighthouse /usr/local/bin/
 ```
