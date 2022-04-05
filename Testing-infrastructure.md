@@ -23,3 +23,17 @@ git clone --recursive -b kiln https://github.com/NethermindEth/nethermind.git
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
 ```
+
+# Prysm
+
+```
+wget https://go.dev/dl/go1.18.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.18.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
+echo 'PATH="$PATH:/usr/local/go/bin"' >> ~/.profile
+go install github.com/bazelbuild/bazelisk@latest
+sudo apt install gcc g++
+git clone -b kiln https://github.com/prysmaticlabs/prysm.git
+cd prysm/
+~/go/bin/bazelisk build //beacon-chain:beacon-chain
+```
