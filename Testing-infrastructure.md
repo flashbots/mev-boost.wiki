@@ -37,3 +37,14 @@ git clone -b kiln https://github.com/prysmaticlabs/prysm.git
 cd prysm/
 ~/go/bin/bazelisk build //beacon-chain:beacon-chain
 ```
+
+# Lighthouse
+
+```
+curl https://sh.rustup.rs -sSf | sh -s -- -y
+source $HOME/.cargo/env
+sudo apt install cmake libclang-dev
+git clone -b unstable https://github.com/sigp/lighthouse.git
+cd lighthouse
+make
+```
