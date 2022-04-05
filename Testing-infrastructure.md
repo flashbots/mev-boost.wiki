@@ -1,3 +1,11 @@
+# Secret
+
+Generate one secret for each pair of consensus+execution clients.
+
+```
+openssl rand -hex 32 | tr -d "\n" > "/tmp/jwtsecret"
+```
+
 # Geth
 
 ```
