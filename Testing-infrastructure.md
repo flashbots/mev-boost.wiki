@@ -51,7 +51,7 @@ cd prysm/
 ```
 curl https://sh.rustup.rs -sSf | sh -s -- -y
 source $HOME/.cargo/env
-sudo apt install cmake libclang-dev
+sudo apt install cmake libclang-dev g++
 git clone -b unstable https://github.com/sigp/lighthouse.git
 cd lighthouse
 make
