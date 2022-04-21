@@ -91,6 +91,37 @@ sudo apt install gcc g++
 git clone -b kiln https://github.com/prysmaticlabs/prysm.git
 cd prysm/
 ~/go/bin/bazelisk build //beacon-chain:beacon-chain
+
+cat > prysm.service <<EOF
+[Unit]
+Description=Prysm Ethereum Client
+After=network.target
+Wants=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+Type=simple
+Restart=always
+RestartSec=5
+TimeoutStopSec=180
+WorkingDirectory=/home/ubuntu/prysm
+ExecStart=bazel run //beacon-chain -- \
+  --genesis-state /home/ubuntu/merge-testnets/kiln/genesis.json \
+  --datadir /var/lib/prysm  \
+  --execution-provider=http://localhost:8551  \
+  --chain-config-file=/home/ubuntu/merge-testnets/kiln/config.yaml \
+  --bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk
+  --jwt-secret=/home/ubuntu/jwtsecret
+
+[Install]
+WantedBy=default.target
+EOF
+
+sudo mv prysm.service /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl start prysm.service
+sudo systemctl status prysm.service
 ```
 
 # Lighthouse
@@ -147,6 +178,6 @@ EOF
 sudo mv nimbus.service /etc/systemd/system/
 
 sudo systemctl daemon-reload
-sudo systemctl start geth.service
-sudo systemctl status geth.service
+sudo systemctl start nimbus.service
+sudo systemctl status nimbus.service
 ```
