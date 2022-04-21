@@ -104,3 +104,41 @@ cd lighthouse
 make
 sudo cp ~/.cargo/bin/lighthouse /usr/local/bin/
 ```
+
+# Nimbus
+
+git clone --branch=kiln-dev-auth https://github.com/status-im/nimbus-eth2.git
+cd nimbus-eth2
+make update OVERRIDE=1
+make nimbus_beacon_node
+
+sudo cp build/nimbus_beacon_node /usr/local/bin
+
+sudo mkdir /var/lib/nimbus
+sudo chown ubuntu:ubuntu /var/lib/nimbus
+
+cat > nimbus.service <<EOF
+[Unit]
+Description=Nimbus Ethereum Client
+After=network.target
+Wants=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+Type=simple
+Restart=always
+RestartSec=5
+TimeoutStopSec=180
+ExecStart=/usr/local/bin/nimbus_beacon_node \\
+  --network=merge-testnets/kiln \\
+  --web3-url=ws://127.0.0.1:8551 \\
+  --rest \\
+  --metrics \\
+  --log-level=DEBUG \\
+  --terminal-total-difficulty-override=20000000000000 \\
+  --jwt-secret="/home/ubuntu/jwtsecret"
+
+[Install]
+WantedBy=default.target
+EOF
