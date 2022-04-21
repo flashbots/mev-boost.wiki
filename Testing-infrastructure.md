@@ -107,7 +107,7 @@ RestartSec=5
 TimeoutStopSec=180
 WorkingDirectory=/home/ubuntu/prysm
 ExecStart=bazel run //beacon-chain -- \\
-  --genesis-state /home/ubuntu/merge-testnets/kiln/genesis.json \\
+  --genesis-state /home/ubuntu/merge-testnets/kiln/genesis.ssz \\
   --datadir /var/lib/prysm  \\
   --execution-provider=http://localhost:8551  \\
   --chain-config-file=/home/ubuntu/merge-testnets/kiln/config.yaml \\
