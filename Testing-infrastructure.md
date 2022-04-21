@@ -3,7 +3,7 @@
 Generate one secret for each pair of consensus+execution clients.
 
 ```
-openssl rand -hex 32 | tr -d "\n" > "/tmp/jwtsecret"
+openssl rand -hex 32 | tr -d "\n" > "/home/ubuntu/jwtsecret"
 ```
 
 # Geth
@@ -18,6 +18,53 @@ git clone -b merge-kiln-v2 https://github.com/MariusVanDerWijden/go-ethereum.git
 cd go-ethereum 
 make geth
 sudo cp ./build/bin/geth /usr/local/bin
+
+sudo mkdir /var/lib/goethereum
+sudo chown ubuntu:ubuntu /var/lib/goethereum/
+
+cp ~/merge-testnets/kiln/genesis.json /var/lib/goethereum/
+
+geth init /var/lib/goethereum/genesis.json --datadir /var/lib/goethereum
+
+cat > geth.service <<EOF
+[Unit]
+Description=Go Ethereum Client - Geth (1337802)
+After=network.target
+Wants=network.target
+
+[Service]
+User=ubuntu
+Group=ubuntu
+Type=simple
+Restart=always
+RestartSec=5
+TimeoutStopSec=180
+ExecStart=/usr/local/bin/geth \\
+    --syncmode=full \\
+    --datadir /var/lib/goethereum \\
+    --metrics \\
+    --metrics.expensive \\
+    --pprof \\
+    --networkid=1337802 \\
+    --http \\
+    --http.api="engine,eth,web3,net,debug" \\
+    --ws \\
+    --ws.api="engine,eth,web3,net,debug" \\
+    --http.corsdomain "*" \\
+    --http.addr "0.0.0.0" \\
+    --authrpc.jwtsecret=/home/ubuntu/jwtsecret \\
+    --override.terminaltotaldifficulty 20000000000000 \\
+    --bootnodes "enode://c354db99124f0faf677ff0e75c3cbbd568b2febc186af664e0c51ac435609badedc67a18a63adb64dacc1780a28dcefebfc29b83fd1a3f4aa3c0eb161364cf94@164.92.130.5:30303"
+
+[Install]
+WantedBy=default.target
+EOF
+
+sudo mv geth.service /etc/systemd/system/
+
+sudo systemctl daemon-reload
+sudo systemctl start geth.service
+sudo systemctl status geth.service
 ```
 
 # Nethermind
