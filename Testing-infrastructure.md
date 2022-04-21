@@ -107,6 +107,7 @@ sudo cp ~/.cargo/bin/lighthouse /usr/local/bin/
 
 # Nimbus
 
+```
 git clone --branch=kiln-dev-auth https://github.com/status-im/nimbus-eth2.git
 cd nimbus-eth2
 make update OVERRIDE=1
@@ -142,3 +143,10 @@ ExecStart=/usr/local/bin/nimbus_beacon_node \\
 [Install]
 WantedBy=default.target
 EOF
+
+sudo mv nimbus.service /etc/systemd/system/
+
+sudo systemctl daemon-reload
+sudo systemctl start geth.service
+sudo systemctl status geth.service
+```
