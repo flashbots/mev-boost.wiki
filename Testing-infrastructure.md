@@ -132,7 +132,7 @@ Restart=always
 RestartSec=5
 TimeoutStopSec=180
 ExecStart=/usr/local/bin/nimbus_beacon_node \\
-  --network=merge-testnets/kiln \\
+  --network=/home/ubuntu/merge-testnets/kiln \\
   --web3-url=ws://127.0.0.1:8551 \\
   --rest \\
   --metrics \\
