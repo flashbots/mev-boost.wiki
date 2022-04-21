@@ -106,13 +106,14 @@ Restart=always
 RestartSec=5
 TimeoutStopSec=180
 WorkingDirectory=/home/ubuntu/prysm
-ExecStart=bazel run //beacon-chain -- \
-  --genesis-state /home/ubuntu/merge-testnets/kiln/genesis.json \
-  --datadir /var/lib/prysm  \
-  --execution-provider=http://localhost:8551  \
-  --chain-config-file=/home/ubuntu/merge-testnets/kiln/config.yaml \
+ExecStart=bazel run //beacon-chain -- \\
+  --genesis-state /home/ubuntu/merge-testnets/kiln/genesis.json \\
+  --datadir /var/lib/prysm  \\
+  --execution-provider=http://localhost:8551  \\
+  --chain-config-file=/home/ubuntu/merge-testnets/kiln/config.yaml \\
   --bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk
-  --jwt-secret=/home/ubuntu/jwtsecret
+  --jwt-secret=/home/ubuntu/jwtsecret \\
+  --accept-terms-of-use
 
 [Install]
 WantedBy=default.target
