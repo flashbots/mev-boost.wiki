@@ -10,9 +10,9 @@
 4. Implement the Flashbots builder. [Expected deadline, first wee of may]
 5. Test the v0.2 specification with kiln, hive, kurtosis. [Expected deadline, second week of may]
 6. Tag this version as Merge-Ready (tm).
-7. Add a second independent builder.
-8. Explore the options for full decentralization of the builders.
-9. Explore the options for full decentralization of the orderflow.
+7. Add a second independent builder. [Expected deadline, end of june]
+8. Explore the options for full decentralization of the builders. [Expected deadline, august]
+9. Explore the options for full decentralization of the orderflow. [Expected deadline, august]
 10. [...]
-11. Magic.
-12. In protocol PBS.
+11. Magic. [daily during sunset :sun_with_face:] 
+12. In protocol PBS. [Expected deadline, 2023]
