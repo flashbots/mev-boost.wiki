@@ -7,7 +7,7 @@
 :heavy_check_mark: [Specification v0.2](https://github.com/flashbots/mev-boost/blob/main/docs/specification.md)
 
 3. Implement the v0.2 specification in mev-boost, merge-mock, and the consensus clients. [Expected deadline, first week of may]
-4. Implement the Flashbots builder. [Expeccted deadline, first wee of may]
+4. Implement the Flashbots builder. [Expected deadline, first wee of may]
 5. Test the v0.2 specification with kiln, hive, kurtosis. [Expected deadline, second week of may]
 6. Tag this version as Merge-Ready (tm).
 7. Add a second independent builder.
