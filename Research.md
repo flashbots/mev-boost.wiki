@@ -7,3 +7,4 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 # Open questions
 
 - [Unconditional payments](https://github.com/flashbots/mev-boost/issues/109)
+- [Late block proposal](https://github.com/flashbots/mev-boost/issues/111)
