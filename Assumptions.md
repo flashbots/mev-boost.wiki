@@ -12,4 +12,4 @@ Builders need the following data:
 Semi-related conversations:
 
 * https://github.com/ethereum/beacon-APIs/pull/206
-* https://discord.com/channels/595666850260713488/874767108809031740/969532892759879700
+* https://discord.com/channels/595666850260713488/874767108809031740/969532892759879700 (ETH R&D `#block-construction`)
