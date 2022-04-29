@@ -1,1 +1,1 @@
-Moved to https://github.com/flashbots/mev-boost/blob/main/docs/specification.md
+Moved to https://github.com/ethereum/execution-apis/pull/209/files
