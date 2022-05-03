@@ -3,6 +3,7 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 # White papers
 
 - [Combining GHOST and Casper](https://arxiv.org/abs/2003.03052)
+  ([elopio's annotations](https://elopio.keybase.pub/papers/2020-combining_ghost_and_casper.pdf))
 
 # Open questions
 
