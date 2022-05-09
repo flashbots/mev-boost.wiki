@@ -1,1 +1,1 @@
-Moved to https://github.com/ethereum/execution-apis/pull/209/files
+Moved to https://github.com/ethereum/builder-specs/pull/2
