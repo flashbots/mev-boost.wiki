@@ -1,3 +1,5 @@
+This page is currently a temporary collection of notes for building and starting various CL/EL clients.
+
 # Secret
 
 Generate one secret for each pair of consensus+execution clients.
