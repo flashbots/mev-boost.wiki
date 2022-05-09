@@ -1,4 +1,4 @@
-This page is currently a temporary collection of notes for building and starting various CL/EL clients.
+These are raw notes to set up a testing infrastructure for the Kiln network. Currently, consensus clients are implementing the mev-boost API, so it is not possible to test the workflow end-to-end yet. We will update the notes as work progresses.
 
 # Secret
 
