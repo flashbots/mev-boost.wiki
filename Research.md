@@ -13,7 +13,7 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 - [Two-slot proposer/builder separation](https://ethresear.ch/t/two-slot-proposer-builder-separation/10980) by Vitalik Buterin (EF)
 - [State of research: increasing censorship resistance of transactions under proposer/builder separation (PBS)](https://notes.ethereum.org/@vbuterin/pbs_censorship_resistance) by Vitalik Buterin (EF)
 - [PBS Censorship-Resistance Alternatives](https://notes.ethereum.org/@fradamt/H1TsYRfJc) by Francesco D'Amato (EF)
-- [Current CrList Proposal](https://notes.ethereum.org/@fradamt/H1ZqdtrBF) by Francesco d'Amato
+- [Current CrList Proposal](https://notes.ethereum.org/@fradamt/H1ZqdtrBF) by Francesco D'Amato
 - [MEV in eth2](https://writings.flashbots.net/research/mev-eth2/) ([associated repo](https://github.com/flashbots/eth2-research)) by Alex Obadia & Taarush Vemulapalli (Flashbots)
 - [Commitee-driven MEV smoothing](https://ethresear.ch/t/committee-driven-mev-smoothing/10408) by Francesco D'Amato (EF)
 - [Exploring Inequality in Proof of Stake](https://ethereum.github.io/beaconrunner/notebooks/naiveurn.html) by Barnabe Monnot (RIG/EF)
