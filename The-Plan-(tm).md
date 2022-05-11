@@ -14,7 +14,8 @@
 
 [Milestone: merge-ready. Expected deadline, second week of may]
 
-:heavy_check_mare: https://github.com/protolambda/mergemock/pull/26
+:heavy_check_mark: https://github.com/protolambda/mergemock/pull/26
+
 :hourglass_flowing_sand: https://github.com/flashbots/mev-boost/pull/119
 
 5. Implement the specification in the flashbots builder.
