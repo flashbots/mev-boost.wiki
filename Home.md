@@ -62,8 +62,9 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
     "id":1
 }'
 
+# Builder REST API is listening at 127.0.0.1:28545
+-> registerValidator
 -> FCU
 -> getHeader
 -> getPayload
-(-> registerValidator anytime)
 ```
