@@ -23,7 +23,7 @@ Diagrams:
 # For Implementers
 
 ### Validator clients
-* call [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) on the beacon node (on startup and on change in `feeRecipient`/`gasLimit`)
+* call [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) on the beacon node (on startup and on change in `fee_recipient`/`gas_limit`)
 
 ### Beacon nodes
 * implement [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator), and forward to mev-boost / the builder network
