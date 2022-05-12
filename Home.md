@@ -2,7 +2,7 @@ Welcome to the mev-boost wiki ❤️
 
 This page contains implementation resources, and the sidebar on the right links to various subpages 👉 
 
-![mev-boost service integration overview](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
+---
 
 ## Resources
 
@@ -12,6 +12,8 @@ Relevant repositories:
 * https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml ([live](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator))
 * https://github.com/protolambda/mergemock
 * https://github.com/flashbots/mev-boost
+
+---
 
 ## For Implementers
 
@@ -26,3 +28,7 @@ Relevant repositories:
 
 ### Relays
 * need to provide the APIs defined in [github.com/ethereum/builder-spec](https://github.com/ethereum/builder-spec) ([see live version](https://ethereum.github.io/builder-specs/)) to the beacon nodes
+
+---
+
+![mev-boost service integration overview](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
