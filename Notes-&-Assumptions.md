@@ -5,10 +5,10 @@ Builders need the following data:
 | Field       | Where it comes from | Notes |
 | ----------- | ------------------- | ----- |
 | `feeRecipient`| validator (`builder_registerValidator`) | |
+| `gasLimit`    | validator (`builder_registerValidator`) | |
 | `timestamp`   | relay (BN)        | value for the timestamp field of the new payload |
 | `prevRandao`  | relay (BN)        | from previous slot |
 | `extraData`   | builder | graffiti from builder, not proposer |
-| `gasLimit`    | validator (`builder_registerValidator`) | |
 
 
 Semi-related conversations:
@@ -19,6 +19,10 @@ Semi-related conversations:
 ---
 
 # Various
+
+* mev-boost will regularly resend validator registrations, in case a relay or builder comes online just after a previous registration was sent out and missed that.
+* mev-boost needs to query all the relays for headers in parallel
+* relays need to have started the build process already and immediately return the best header they have
 
 ### validator-index vs pubkey
 
