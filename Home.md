@@ -73,6 +73,9 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
 -> registerValidator
 -> getHeader
 -> getPayload
+
+# getHeader:
+curl 127.0.0.1:28545/eth/v1/builder/header/1/PREVIOUS_BLOCKHASH/0xa
 ```
 
 Produce a new block with FCU:
