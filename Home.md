@@ -10,9 +10,8 @@ Relevant repositories:
 * https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml ([live](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator))
 * https://github.com/protolambda/mergemock
 * https://github.com/flashbots/mev-boost
-* https://github.com/ralexstokes/mev-boost-rs
 
-## Implementers
+## For Implementers
 
 ### Validator clients
 * need to implement the [`register_validator`](https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml) API call to the beacon node (on startup and on change in `feeRecipient`/`gasLimit`)
