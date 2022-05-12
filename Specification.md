@@ -1,1 +1,0 @@
-Moved to https://github.com/ethereum/builder-specs/pull/2
