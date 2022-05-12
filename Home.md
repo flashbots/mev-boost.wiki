@@ -14,7 +14,7 @@ Relevant repositories:
 ## For Implementers
 
 ### Validator clients
-* need to implement the [`register_validator`](https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml) API call to the beacon node (on startup and on change in `feeRecipient`/`gasLimit`)
+* need to implement the [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) API call to the beacon node (on startup and on change in `feeRecipient`/`gasLimit`)
 
 ### Beacon nodes
 * need to implement the APIs defined in [github.com/ethereum/builder-spec](https://github.com/ethereum/builder-spec) ([see live version](https://ethereum.github.io/builder-specs/)) to communicate with external block builders
