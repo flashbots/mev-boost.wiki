@@ -13,6 +13,11 @@ Relevant repositories:
 * https://github.com/protolambda/mergemock
 * https://github.com/flashbots/mev-boost
 
+Diagrams:
+
+* [Service integration diagram](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
+* [API sequence diagram](https://github.com/flashbots/mev-boost/blob/main/docs/block-proposal.png)
+
 ---
 
 ## For Implementers
@@ -31,4 +36,10 @@ Relevant repositories:
 
 ---
 
-![mev-boost service integration overview](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
+### Testing
+
+Currently the easiest way to getting started is by using the relay and builder-api in [mergemock](https://github.com/protolambda/mergemock):
+
+TODO
+
+... kiln instructions
