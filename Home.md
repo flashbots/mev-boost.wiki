@@ -55,7 +55,7 @@ git clone --branch beta1 https://github.com/flashbots/mergemock.git
 cd mergemock
 go run . relay
 
-curl --location --request POST 'http://127.0.0.1:8551' --data-raw '{
+curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:8551' --data-raw '{
     "jsonrpc":"2.0",
     "method":"eth_getBlockByNumber",
     "params":["latest", false],
