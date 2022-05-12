@@ -52,13 +52,16 @@ Missing:
 
 # Testing
 
-Right now, the easiest way to get started is by using the mergemock relay (which implements the builder-api). Use this branch: https://github.com/flashbots/mergemock/tree/beta1
+## Using mergemock
+
+You can test the builder API with the mergemock relay. Use this branch: https://github.com/flashbots/mergemock/tree/beta1
 
 ```bash
 git clone --branch beta1 https://github.com/flashbots/mergemock.git
 cd mergemock
 go run . relay
 
+# Call eth_getBlockByNumber to get current blockHash
 curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:8551' --data-raw '{
     "jsonrpc":"2.0",
     "method":"eth_getBlockByNumber",
@@ -68,7 +71,26 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
 
 # Builder REST API is listening at 127.0.0.1:28545
 -> registerValidator
--> FCU
 -> getHeader
 -> getPayload
 ```
+
+Produce a new block with FCU:
+```bash
+curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:8551' --data-raw '{
+    "jsonrpc":"2.0",
+    "method":"engine_forkchoiceUpdatedV1",
+    "params":[
+        {
+            "headBlockHash": "PREVIOUS_BLOCKHASH",
+            "safeBlockHash": "PREVIOUS_BLOCKHASH",
+            "finalizedBlockHash": "PREVIOUS_BLOCKHASH"
+        }, 
+        {
+            "timestamp": "0x1234",
+            "prevRandao": "0xc2fa210081542a87f334b7b14a2da3275e4b281dd77b007bcfcb10e34c42052e",
+            "suggestedFeeRecipient": "0xdfb434922631787e43725c6b926e989875125751"
+        }
+    ],
+    "id":1
+}'
