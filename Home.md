@@ -2,6 +2,8 @@ Welcome to the mev-boost wiki ❤️
 
 This page contains implementation resources, and the sidebar on the right links to various subpages 👉 
 
+![mev-boost service integration overview](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
+
 ## Resources
 
 Relevant repositories:
