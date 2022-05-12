@@ -48,7 +48,7 @@ Diagrams:
 
 # Testing
 
-Currently the easiest way to getting started is by using the relay and builder-api in [mergemock](https://github.com/protolambda/mergemock):
+Right now, the easiest way to get started is by using the mergemock relay (which implements the builder-api). Use this branch: https://github.com/flashbots/mergemock/tree/beta1
 
 ```bash
 git clone --branch beta1 https://github.com/flashbots/mergemock.git
