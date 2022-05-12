@@ -4,7 +4,7 @@ This page contains implementation resources, and the sidebar on the right links 
 
 ---
 
-## Resources
+# Resources
 
 Relevant repositories:
 
@@ -20,7 +20,7 @@ Diagrams:
 
 ---
 
-## For Implementers
+# For Implementers
 
 ### Validator clients
 * call [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) on the beacon node (on startup and on change in `feeRecipient`/`gasLimit`)
@@ -36,7 +36,7 @@ Diagrams:
 
 ---
 
-### Testing
+# Testing
 
 Currently the easiest way to getting started is by using the relay and builder-api in [mergemock](https://github.com/protolambda/mergemock):
 
