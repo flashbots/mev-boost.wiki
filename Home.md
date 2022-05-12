@@ -36,10 +36,34 @@ Diagrams:
 
 ---
 
+# Implementation status
+
+* [mergemock](https://github.com/protolambda/mergemock)
+  * Relay+builder API implemented in mergemock
+  * 2 outstanding PRs: https://github.com/protolambda/mergemock/pulls
+* https://github.com/flashbots/mergemock/tree/beta1 is the current branch that has the API, all the correct datatypes and the eth_getBlockBy* API
+* What's still missing is the domain in the BLS signature, it currently signs without a domain. tracking in https://github.com/protolambda/mergemock/issues/29)
+
+---
+
 # Testing
 
 Currently the easiest way to getting started is by using the relay and builder-api in [mergemock](https://github.com/protolambda/mergemock):
 
-TODO
+```bash
+git clone --branch beta1 https://github.com/flashbots/mergemock.git
+cd mergemock
+go run . relay
 
-... kiln instructions
+curl --location --request POST 'http://127.0.0.1:8551' --data-raw '{
+    "jsonrpc":"2.0",
+    "method":"eth_getBlockByNumber",
+    "params":["latest", false],
+    "id":1
+}'
+
+-> FCU
+-> getHeader
+-> getPayload
+(-> registerValidator anytime)
+```
