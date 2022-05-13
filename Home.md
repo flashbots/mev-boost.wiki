@@ -52,6 +52,14 @@ Missing:
 
 # Testing
 
+## Kiln
+
+You can use our Kiln relay+builder at https://builder-relay-kiln.flashbots.net
+
+```bash
+curl https://builder-relay-kiln.flashbots.net/eth/v1/builder/status
+```
+
 ## Using mergemock
 
 You can test the builder API with the mergemock relay. Use this branch: https://github.com/flashbots/mergemock/tree/beta1
