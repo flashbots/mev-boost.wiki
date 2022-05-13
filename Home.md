@@ -77,17 +77,7 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
     "id":1
 }'
 
-# Builder REST API is listening at 127.0.0.1:28545
--> registerValidator
--> getHeader
--> getPayload
-
-# getHeader:
-curl 127.0.0.1:28545/eth/v1/builder/header/1/PREVIOUS_BLOCKHASH/0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-```
-
-Produce a new block with FCU:
-```bash
+# Next produce a new block with FCU, using the hash from 👆
 curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:8551' --data-raw '{
     "jsonrpc":"2.0",
     "method":"engine_forkchoiceUpdatedV1",
@@ -105,3 +95,13 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
     ],
     "id":1
 }'
+
+# Then you can use the builder REST API at 127.0.0.1:28545
+-> registerValidator
+-> getHeader
+-> getPayload
+
+# getHeader
+curl 127.0.0.1:28545/eth/v1/builder/header/1/PREVIOUS_BLOCKHASH/0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+```
+
