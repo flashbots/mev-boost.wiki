@@ -83,7 +83,7 @@ curl --header 'Content-Type: application/json' --request POST 'http://127.0.0.1:
 -> getPayload
 
 # getHeader:
-curl 127.0.0.1:28545/eth/v1/builder/header/1/PREVIOUS_BLOCKHASH/0xa
+curl 127.0.0.1:28545/eth/v1/builder/header/1/PREVIOUS_BLOCKHASH/0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 ```
 
 Produce a new block with FCU:
