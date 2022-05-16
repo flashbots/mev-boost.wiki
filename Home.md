@@ -65,7 +65,7 @@ curl https://builder-relay-kiln.flashbots.net/eth/v1/builder/status
 You can test the builder API with the mergemock relay. Use this branch: https://github.com/flashbots/mergemock/tree/beta1
 
 ```bash
-git clone --branch beta1 https://github.com/flashbots/mergemock.git
+git clone https://github.com/protolambda/mergemock.git
 cd mergemock
 go run . relay
 
