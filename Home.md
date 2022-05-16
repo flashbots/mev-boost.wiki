@@ -11,7 +11,7 @@ Relevant repositories:
 * https://github.com/ethereum/builder-specs ([live](https://ethereum.github.io/builder-specs/))
 * https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml ([live](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator))
 * https://github.com/protolambda/mergemock
-* https://github.com/flashbots/mev-boost ([Docker image](https://hub.docker.com/r/flashbots/mev-boost/tags))
+* https://github.com/flashbots/mev-boost ([Docker image](https://hub.docker.com/r/flashbots/mev-boost))
 
 Diagrams:
 
