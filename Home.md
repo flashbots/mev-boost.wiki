@@ -40,12 +40,12 @@ Diagrams:
 
 * [mergemock](https://github.com/protolambda/mergemock)
   * Relay+builder API implemented in mergemock
-  * 2 outstanding PRs: https://github.com/protolambda/mergemock/pulls
-  * https://github.com/flashbots/mergemock/tree/beta1 is the current branch that has the API, all the correct datatypes and the eth_getBlockBy* API
-* mev-boost builder api integration is almost done, see `rest` branch / https://github.com/flashbots/mev-boost/pull/119
+
+* mev-boost
+  * builder REST api integration is almost done, see `rest` branch / https://github.com/flashbots/mev-boost/pull/119
 
 Missing:
-* domain in the BLS signature (it currently signs without a domain). tracked in https://github.com/protolambda/mergemock/issues/29
+* domain in the BLS signature (it currently signs without a domain). tracked in https://github.com/protolambda/mergemock/issues/29 / https://github.com/protolambda/mergemock/pull/33
 
 
 ---
