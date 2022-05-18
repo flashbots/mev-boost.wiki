@@ -41,7 +41,8 @@ Diagrams:
 * mev-boost: relay+builder API implemented ☑️
 * [mergemock](https://github.com/protolambda/mergemock): relay+builder API implemented ☑️
 
-Missing:
+Missing/issues:
+* BLS signature issues in mergemock relay: https://github.com/protolambda/mergemock/issues/41
 * BLS signature domain in the Flashbots Kiln test builder (it currently signs without a domain)
 
 ---
