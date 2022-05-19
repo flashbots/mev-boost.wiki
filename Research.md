@@ -24,6 +24,9 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 - [RNG exploitability analysis assuming pure RANDAO-based main chain](https://ethresear.ch/t/rng-exploitability-analysis-assuming-pure-randao-based-main-chain/1825) by Vitalik Buterin (EF)
 - [Exploring the RANDAO game in PoS Ethereum](https://ethereum.github.io/beaconrunner/notebooks/randao/randao.html) by Caspar Schwarz-Schilling & Barnabe Monnot (RIG/EF)
 - [Rocketpool Post-Merge research](https://github.com/rocket-pool/rocketpool-research/tree/master/Post%20Merge)
+- [Proposer Boost Considerations](https://notes.ethereum.org/@casparschwa/H1T0k7b85) by Caspar Schwarz-Schilling (RIG/EF)
+- [(Un-)Timeliness in PoS Ethereum](https://notes.ethereum.org/@casparschwa/ByHu1XZUq) by Caspar Schwarz-Schilling (RIG/EF)
+- [Retroactive Proposer Rewards](https://notes.ethereum.org/@casparschwa/S1vcyXZL9) by Caspar Schwarz-Schilling (RIG/EF)
 
 
 # Talks
@@ -39,11 +42,10 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 
 
 
-
-
 # Open questions
 
 - [Unconditional payments](https://github.com/flashbots/mev-boost/issues/109)
 - [Late block proposal](https://github.com/flashbots/mev-boost/issues/111)
 - [Header and bid publicly accessible](https://github.com/flashbots/mev-boost/issues/112)
 - [Transaction cancellation](https://github.com/flashbots/mev-boost/issues/113)
+- [Relays gossiping payloads between each other & multiple relays with the same payload](https://github.com/flashbots/mev-boost/issues/122)
