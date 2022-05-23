@@ -4,7 +4,7 @@ This page contains implementation resources, and the sidebar on the right links 
 
 ---
 
-# Resources
+# Implementation Resources
 
 Relevant repositories:
 
