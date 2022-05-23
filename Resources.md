@@ -3,7 +3,7 @@
 - PBS introduction: [https://streameth.tv/event/mev-day](https://streameth.tv/event/mev-day) - talks from Vitalik (~44:00), Justin Drake
 - [Proposer/block builder separation-friendly fee market designs](https://ethresear.ch/t/proposer-block-builder-separation-friendly-fee-market-designs/9725) (@vbuterin)
 - [MEV-Boost: Merge ready Flashbots Architecture](https://ethresear.ch/t/mev-boost-merge-ready-flashbots-architecture/11177) (@thegostep)
-- [Builder API Specs](https://github.com/ethereum/builder-specs)
+- Builder API Specs: https://github.com/ethereum/builder-specs
 
 ## Eth2
 
