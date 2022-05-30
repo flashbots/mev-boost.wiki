@@ -1,6 +1,12 @@
-## PBS
+## General
 
-- PBS introduction: [https://streameth.tv/event/mev-day](https://streameth.tv/event/mev-day) - talks from Vitalik (~44:00), Justin Drake
+* [The Hitchhiker's Guide to Ethereum](https://members.delphidigital.io/reports/the-hitchhikers-guide-to-ethereum/) - very good technical introduction
+
+## PBS & mev-boost
+
+- [mev.day talks](https://www.youtube.com/playlist?list=PLRHMe0bxkuel3w3C7P_WVvp9ShLi3HKRI)
+  - [MEV on ETH2: MEV-boost, PBS, Danksharding... How do the pieces fit together? - Vitalik Buterin (EF)](https://www.youtube.com/watch?v=OD54WfVuDWw&list=PLRHMe0bxkuel3w3C7P_WVvp9ShLi3HKRI&index=28) (YouTube, 30min)
+  - [Tackling MEV with cryptography - Justin Drake (EF)](https://www.youtube.com/watch?v=mpRq-WFihz8&list=PLRHMe0bxkuel3w3C7P_WVvp9ShLi3HKRI&index=29) (YouTube, 19min)
 - [Proposer/block builder separation-friendly fee market designs](https://ethresear.ch/t/proposer-block-builder-separation-friendly-fee-market-designs/9725) (@vbuterin)
 - [MEV-Boost: Merge ready Flashbots Architecture](https://ethresear.ch/t/mev-boost-merge-ready-flashbots-architecture/11177) (@thegostep)
 - Builder API Specs: https://github.com/ethereum/builder-specs
