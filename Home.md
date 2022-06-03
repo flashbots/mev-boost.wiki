@@ -12,6 +12,8 @@ Relevant repositories:
 * https://github.com/flashbots/mev-boost ([Docker image](https://hub.docker.com/r/flashbots/mev-boost))
 * https://github.com/ralexstokes/mev-rs
 * https://github.com/protolambda/mergemock
+* https://github.com/flashbots/go-boost-utils
+* https://github.com/flashbots/boost-geth-builder
 
 Diagrams:
 
@@ -38,12 +40,8 @@ Diagrams:
 
 # Implementation status
 
-* mev-boost: relay+builder API implemented ☑️
+* [mev-boost](https://github.com/flashbots/mev-boost): relay+builder API implemented ☑️
 * [mergemock](https://github.com/protolambda/mergemock): relay+builder API implemented ☑️
-
-Missing/issues:
-* BLS signature issues in mergemock relay: https://github.com/protolambda/mergemock/issues/41
-* BLS signature domain in the Flashbots Kiln test builder (it currently signs without a domain)
 
 ---
 
