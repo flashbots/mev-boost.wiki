@@ -24,7 +24,7 @@
 
 [Milestone: merge-ready.]
 
-5. Implement the specification in the consensus clients. 
+6. Implement the specification in the consensus clients. 
 
 :hourglass_flowing_sand: in progress, currently live testing
 
@@ -32,26 +32,26 @@
 
 [Milestone: all-client-support. Expected deadline, mid june]
 
-6. Test with kiln, ropsten (maybe hive, kurtosis). 
+7. Test with kiln, ropsten (maybe hive, kurtosis). 
 
 [Milestone: end-to-end-ready. Expected deadline, end of june]
 
-7. Add requirements specific for validator pools.
+8. Add requirements specific for validator pools.
 
 [Milestone: validator-pool-extras. Expected deadline, mid june]
 
-8. Add requirements specific for big validators.
+9. Add requirements specific for big validators.
 
 [Milestone: big-extras. Expected deadline, mid of july]
 
-9. Add a second independent builder. [Expected deadline, end of july]
+10. Add a second independent builder. [Expected deadline, end of july]
 
-10. Explore the options for decentralization of the builders. [Expected deadline, august]
+11. Explore the options for decentralization of the builders. [Expected deadline, august]
 
-11. Explore the options for decentralization of the orderflow. [Expected deadline, august]
+12. Explore the options for decentralization of the orderflow. [Expected deadline, august]
 
-12. [...]
+13. [...]
 
-13. Magic. [daily during sunset :sun_with_face:]
+14. Magic. [daily during sunset :sun_with_face:]
  
-14. In protocol PBS. [Expected deadline, 2023]
+15. In protocol PBS. [Expected deadline, 2023]
