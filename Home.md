@@ -57,6 +57,15 @@ You can use our Kiln relay+builder at https://builder-relay-kiln.flashbots.net
 curl https://builder-relay-kiln.flashbots.net/eth/v1/builder/status
 ```
 
+## Ropsten
+
+
+Use our Ropsten relay+builder at https://builder-relay-ropsten.flashbots.net
+
+```bash
+curl https://builder-relay-ropsten.flashbots.net/eth/v1/builder/status
+```
+
 ## Using mergemock
 
 You can test the builder API with the [mergemock](https://github.com/protolambda/mergemock) relay.
