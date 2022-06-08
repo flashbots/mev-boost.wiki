@@ -12,25 +12,29 @@
 
 4. Implement the specification in mev-boost and mergemock.
 
-[Milestone: merge-ready. Expected deadline, second week of may]
+[Milestone: merge-ready.]
 
-:heavy_check_mark: https://github.com/protolambda/mergemock/pull/26
+:heavy_check_mark: https://github.com/flashbots/mev-boost
 
-:hourglass_flowing_sand: https://github.com/flashbots/mev-boost/pull/119
+:heavy_check_mark: https://github.com/protolambda/mergemock
 
 5. Implement the specification in the flashbots builder.
 
-[Milestone: merge-ready. Expected deadline, second week of may]
+:heavy_check_mark: https://builder-relay-ropsten.flashbots.net/ + https://builder-relay-kiln.flashbots.net/
+
+[Milestone: merge-ready.]
 
 5. Implement the specification in the consensus clients. 
 
-[Milestone: end-to-end-ready. Expected deadline, end of may for the first client]
+:hourglass_flowing_sand: in progress, currently live testing
+
+[Milestone: end-to-end-ready.]
 
 [Milestone: all-client-support. Expected deadline, mid june]
 
-6. Test with kiln, hive, kurtosis. 
+6. Test with kiln, ropsten (maybe hive, kurtosis). 
 
-[Milestone: end-to-end-ready. Expected deadline, end of may]
+[Milestone: end-to-end-ready. Expected deadline, end of june]
 
 7. Add requirements specific for validator pools.
 
@@ -38,9 +42,9 @@
 
 8. Add requirements specific for big validators.
 
-[Milestone: big-extras. Expected deadline, end of june]
+[Milestone: big-extras. Expected deadline, mid of july]
 
-9. Add a second independent builder. [Expected deadline, end of june]
+9. Add a second independent builder. [Expected deadline, end of july]
 
 10. Explore the options for decentralization of the builders. [Expected deadline, august]
 
