@@ -24,17 +24,17 @@
 
 [Milestone: merge-ready.]
 
-6. Implement the specification in the consensus clients. 
+6. Test with kiln, ropsten (maybe hive, kurtosis). 
+
+:hourglass_flowing_sand: in progress, Flashbots builder on Kiln and Ropsten is up and running.
+
+[Milestone: end-to-end-ready. Expected deadline, end of june]
+
+7. Implement the specification in the consensus clients. 
 
 :hourglass_flowing_sand: in progress, currently live testing
 
-[Milestone: end-to-end-ready.]
-
-[Milestone: all-client-support. Expected deadline, mid june]
-
-7. Test with kiln, ropsten (maybe hive, kurtosis). 
-
-[Milestone: end-to-end-ready. Expected deadline, end of june]
+[Milestone: all-client-support. Expected deadline, end of june]
 
 8. Add requirements specific for validator pools.
 
