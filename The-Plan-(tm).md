@@ -34,6 +34,8 @@
 
 :hourglass_flowing_sand: in progress, currently live testing
 
+See also the consensus client implementation status table here: https://github.com/flashbots/mev-boost/wiki#implementation-status
+
 [Milestone: all-client-support. Expected deadline, end of june]
 
 #### 8. Add requirements specific for validator pools.
