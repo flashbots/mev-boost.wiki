@@ -47,8 +47,18 @@ These are the required parts to implement:
 
 # Implementation status
 
-* [mev-boost](https://github.com/flashbots/mev-boost): relay+builder API implemented ☑️
-* [mergemock](https://github.com/protolambda/mergemock): relay+builder API implemented ☑️
+* [mev-boost](https://github.com/flashbots/mev-boost) ✅
+* [mergemock](https://github.com/protolambda/mergemock) ✅
+
+### Consensus clients
+
+| Project         | Integration | Testable | Guide |
+| --------------- | ----------- | -------- | ----- |
+| [**Teku**](https://github.com/ConsenSys/teku)        | advanced    | yes      | [link](https://hackmd.io/@StefanBratanov/BkMlo1RO9) |
+| [**Lighthouse**](https://github.com/sigp/lighthouse)  | advanced    | yes      | ?     |
+| [**Lodestar**](https://github.com/ChainSafe/lodestar)    | advanced    | ?        | ?     |
+| [**Nimbus**](https://github.com/status-im/nimbus-eth2/)      | halfway     | ?        | ?     |
+| [**Prysm**](https://github.com/prysmaticlabs/prysm/)       | halfway     | no       | -     |
 
 ---
 
