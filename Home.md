@@ -81,6 +81,10 @@ Use our Ropsten relay+builder at https://builder-relay-ropsten.flashbots.net
 curl https://builder-relay-ropsten.flashbots.net/eth/v1/builder/status
 ```
 
+## Local testnet (privnet)
+
+You can spin up a local testnet (aka. privnet) to control all the validators. Here's a quick, rough guide: https://github.com/flashbots/mev-boost/blob/main/docs/geth-pos-privnet.md
+
 ## Using mergemock
 
 You can test the builder API with the [mergemock](https://github.com/protolambda/mergemock) relay.
