@@ -36,7 +36,7 @@ These are the required parts to implement:
 * implement [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) API call (on startup, change in `fee_recipient`/`gas_limit` and periodically as outlined ☝️)
 
 ### Beacon nodes
-* implement [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator), and forward to mev-boost / the builder network
+* implement [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) forwarding to mev-boost / the builder network
 * implement the APIs defined in [github.com/ethereum/builder-spec](https://github.com/ethereum/builder-spec) ([see live version](https://ethereum.github.io/builder-specs/)) to communicate with external block builders
 * ask EL client and external block builders for a block
 * provide the highest paying block to the proposer
