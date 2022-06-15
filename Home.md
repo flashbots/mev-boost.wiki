@@ -58,8 +58,8 @@ These are the required parts to implement:
 | [**Teku**](https://github.com/ConsenSys/teku)        | advanced    | ✅      | [link](https://hackmd.io/@StefanBratanov/BkMlo1RO9) |
 | [**Lighthouse**](https://github.com/sigp/lighthouse)  | advanced    | ✅      | [PR](https://github.com/sigp/lighthouse/pull/3134)     |
 | [**Lodestar**](https://github.com/ChainSafe/lodestar)    | advanced    | -        | ?     |
-| [**Nimbus**](https://github.com/status-im/nimbus-eth2/)      | halfway     | -        | ?     |
-| [**Prysm**](https://github.com/prysmaticlabs/prysm/)       | halfway     | -       | -     |
+| [**Nimbus**](https://github.com/status-im/nimbus-eth2/)      | ongoing     | -        | ?     |
+| [**Prysm**](https://github.com/prysmaticlabs/prysm/)       | ongoing     | -       | -     |
 
 ---
 
