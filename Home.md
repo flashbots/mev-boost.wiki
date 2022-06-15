@@ -32,6 +32,7 @@ Relays:
 These are the required parts to implement:
 
 ### Validator clients
+* https://github.com/ethereum/builder-specs/blob/main/specs/validator.md
 * call [`register_validator`](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator) on the beacon node (on startup and on change in `fee_recipient`/`gas_limit`)
 
 ### Beacon nodes
