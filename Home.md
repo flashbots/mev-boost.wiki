@@ -56,7 +56,7 @@ These are the required parts to implement:
 | Project         | Integration | Testable | Guide |
 | --------------- | ----------- | -------- | ----- |
 | [**Teku**](https://github.com/ConsenSys/teku)        | advanced    | yes      | [link](https://hackmd.io/@StefanBratanov/BkMlo1RO9) |
-| [**Lighthouse**](https://github.com/sigp/lighthouse)  | advanced    | yes      | ?     |
+| [**Lighthouse**](https://github.com/sigp/lighthouse)  | advanced    | yes      | [PR](https://github.com/sigp/lighthouse/pull/3134)     |
 | [**Lodestar**](https://github.com/ChainSafe/lodestar)    | advanced    | ?        | ?     |
 | [**Nimbus**](https://github.com/status-im/nimbus-eth2/)      | halfway     | ?        | ?     |
 | [**Prysm**](https://github.com/prysmaticlabs/prysm/)       | halfway     | no       | -     |
