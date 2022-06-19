@@ -1,1 +1,0 @@
-These are the users, categories, and roles around mev-boost.
