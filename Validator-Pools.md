@@ -16,3 +16,9 @@ https://lido.fi/
 
 # Rocket Pool
 
+https://rocketpool.net/
+
+## Blog
+
+- [The Merge, 0x02, MEV, and the Future of the Protocol](https://medium.com/rocket-pool/the-merge-0x02-mev-and-the-future-of-the-protocol-c7451337ec40)
+
