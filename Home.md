@@ -53,13 +53,13 @@ These are the required parts to implement:
 
 ### Consensus clients
 
-| Project         | Integration | Testable | Guide |
-| --------------- | ----------- | -------- | ----- |
-| [**Teku**](https://github.com/ConsenSys/teku)        | advanced    | ✅      | [link](https://hackmd.io/@StefanBratanov/BkMlo1RO9) |
-| [**Lighthouse**](https://github.com/sigp/lighthouse)  | advanced    | ✅      | [PR](https://github.com/sigp/lighthouse/pull/3134)     |
-| [**Lodestar**](https://github.com/ChainSafe/lodestar)    | advanced    | -        | ?     |
-| [**Nimbus**](https://github.com/status-im/nimbus-eth2/)      | ongoing     | -        | ?     |
-| [**Prysm**](https://github.com/prysmaticlabs/prysm/)       | ongoing     | -       | -     |
+| Project                                             | Status                                                                                                              
+| --------------------------------------------------- | ---------------------------------------------------------------------------------------- |                          
+| [Teku](https://github.com/ConsenSys/teku)           | Completed, ready for testing ([#156](https://github.com/flashbots/mev-boost/issues/156)) |                          
+| [Lighthouse](https://github.com/sigp/lighthouse)    | Advanced ([#160](https://github.com/flashbots/mev-boost/issues/160))                     |                          
+| [Lodestar](https://github.com/ChainSafe/lodestar)   | Advanced ([#157](https://github.com/flashbots/mev-boost/issues/157))                     |                          
+| [Nimbus](https://github.com/status-im/nimbus-eth2/) | In progress ([#159](https://github.com/flashbots/mev-boost/issues/159))                  |                          
+| [Prysm](https://github.com/prysmaticlabs/prysm/)    | In progress ([#158](https://github.com/flashbots/mev-boost/issues/158))                  |
 
 ---
 
