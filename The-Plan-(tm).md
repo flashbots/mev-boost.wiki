@@ -46,7 +46,7 @@ See also the consensus client implementation status table here: https://github.c
 
 #### 9. Add requirements specific for validator pools.
 
-[Milestone: [validator-pool-extras](https://github.com/flashbots/mev-boost/milestone/6). Expected deadline, early july]
+[Milestone: [validator-pool-extras](https://github.com/flashbots/mev-boost/milestone/6). Expected deadline, mid july]
 
 #### 10. Add requirements specific for big validators.
 
