@@ -24,13 +24,19 @@
 
 [Milestone: merge-ready.]
 
-#### 6. Test with kiln, ropsten (maybe hive, kurtosis). 
+#### 6. Audit the version of mev-boost implementing the builder API v0.1.0.
+
+:hourglass_flowing_sand: [in progress](https://github.com/flashbots/mev-boost/issues/161).
+
+[Milestone: merge-ready.]
+
+#### 7. Test with kiln, ropsten (maybe hive, kurtosis). 
 
 :hourglass_flowing_sand: in progress, Flashbots builder on Kiln and Ropsten is up and running.
 
 [Milestone: end-to-end-ready. Expected deadline, end of june]
 
-#### 7. Implement the specification in the consensus clients. 
+#### 8. Implement the specification in the consensus clients. 
 
 :hourglass_flowing_sand: in progress, currently live testing
 
@@ -38,22 +44,26 @@ See also the consensus client implementation status table here: https://github.c
 
 [Milestone: [all-client-support](https://github.com/flashbots/mev-boost/milestone/4). Expected deadline, end of june]
 
-#### 8. Add requirements specific for validator pools.
+#### 9. Add requirements specific for validator pools.
 
 [Milestone: validator-pool-extras. Expected deadline, mid june]
 
-#### 9. Add requirements specific for big validators.
+#### 10. Add requirements specific for big validators.
 
 [Milestone: big-extras. Expected deadline, mid of july]
 
-#### 10. Add a second independent builder. [Expected deadline, end of july]
+#### 11. Add a second independent builder. [Expected deadline, end of july]
 
-#### 11. Explore the options for decentralization of the builders. [Expected deadline, august]
+#### 12. Explore the options for decentralization of the builders. [Expected deadline, august]
 
-#### 12. Explore the options for decentralization of the orderflow. [Expected deadline, august]
+#### 13. Explore the options for decentralization of the orderflow. [Expected deadline, august]
 
-#### 13. [...]
+#### 14. Audit
 
-#### 14. Magic. [daily during sunset :sun_with_face:]
+[Milestone: safe-merge. Expected deadline, september]
+
+#### 15. [...]
+
+#### 16. Magic. [daily during sunset :sun_with_face:]
  
-#### 15. In protocol PBS. [Expected deadline, 2023]
+#### 17. In protocol PBS. [Expected deadline, 2023]
