@@ -55,7 +55,7 @@ cd teku
 ./gradlew installDist
 ```
 
-TODO Run
+TODO Run validator and beacon
 
 ### mev-boost
 
