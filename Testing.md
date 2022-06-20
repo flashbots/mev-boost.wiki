@@ -22,14 +22,14 @@ openssl rand -hex 32 | tr -d "\n" > ~/workspace/kiln/jwtsecret
 ```
 wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
-sudo apt-get update
-sudo apt-get install apt-transport-https
-sudo apt-get update
-sudo apt-get install dotnet-sdk-6.0
+sudo apt update
+sudo apt install apt-transport-https
+sudo apt update
+sudo apt install dotnet-sdk-6.0
 ```
 
 ```
-sudo apt-get install libsnappy-dev libc6-dev libc6
+sudo apt install libsnappy-dev libc6-dev libc6
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.so
 ```
 
