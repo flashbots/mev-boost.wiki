@@ -35,10 +35,12 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.
 
 ```
 cd ~/workspace/kiln
-git clone --recursive -b kiln https://github.com/NethermindEth/nethermind.git
+git clone --recursive -b kiln https://github.com/NethermindEth/nethermind
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
 ```
+
+TODO Run
 
 ### Teku
 
@@ -48,7 +50,29 @@ sudo apt install default-jre
 
 ```
 cd ~/workspace/kiln
-git clone https://github.com/ConsenSys/teku.git
+git clone https://github.com/ConsenSys/teku
 cd teku
 ./gradlew installDist
+```
+
+TODO Run
+
+### mev-boost
+
+```
+wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go 
+sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
+```
+
+```
+sudo apt install make gcc
+```
+
+```
+cd ~/workspace/kiln
+git clone https://github.com/flashbots/mev-boost
+cd mev-boost
+make build
 ```
