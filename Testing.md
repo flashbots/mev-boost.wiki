@@ -1,4 +1,4 @@
-These steps are for Ubuntu 22.04
+All of these steps are for Ubuntu 22.04.
 
 ```
 sudo apt install git
