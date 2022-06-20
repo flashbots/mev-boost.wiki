@@ -32,7 +32,7 @@ Read the [open research questions](https://github.com/flashbots/mev-boost/wiki/R
 
 The alternative to running `mev-boost` would be to get blocks from your local execution client, which can only get transactions from the public mempool and is not optimized for MEV extraction, so your rewards are likely to be less. 
 
-Or to implement your own builder, which is a complicated task and still leaves you with the problem of finding transactions that extract MEV and are not going through the mempool.
+Or to implement your own builder, which is a complicated task and still leaves you with the problem of finding transactions that extract MEV and are not going through the public mempool.
 
 ## How do I select which relay to run and make sure the relays are not acting maliciously?
 
