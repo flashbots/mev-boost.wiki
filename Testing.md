@@ -12,7 +12,7 @@ cd ~/workspace/kiln
 ```
 
 ```
-openssl rand -hex 32 | tr -d "\n" > "~/workspace/kiln/jwtsecret"
+openssl rand -hex 32 | tr -d "\n" > ~/workspace/kiln/jwtsecret
 ```
 
 ## Teku+Nethermind+mev-boost
