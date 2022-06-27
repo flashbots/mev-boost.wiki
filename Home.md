@@ -24,6 +24,7 @@ Relays:
 
 * https://builder-relay-kiln.flashbots.net
 * https://builder-relay-ropsten.flashbots.net
+* https://builder-relay-sepolia.flashbots.net
 
 ---
 
