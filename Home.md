@@ -69,17 +69,24 @@ These are the required parts to implement:
 
 You can use our Kiln relay+builder at https://builder-relay-kiln.flashbots.net
 
-```bash
-curl https://builder-relay-kiln.flashbots.net/eth/v1/builder/status
+```
+./mev-boost -kiln -relays https://0xb5246e299aeb782fbc7c91b41b3284245b1ed5206134b0028b81dfb974e5900616c67847c2354479934fc4bb75519ee1@builder-relay-kiln.flashbots.net
 ```
 
 ## Ropsten
 
-
 Use our Ropsten relay+builder at https://builder-relay-ropsten.flashbots.net
 
-```bash
-curl https://builder-relay-ropsten.flashbots.net/eth/v1/builder/status
+```
+ ./mev-boost -ropsten -relays https://0xb124d80a00b80815397b4e7f1f05377ccc83aeeceb6be87963ba3649f1e6efa32ca870a88845917ec3f26a8e2aa25c77@builder-relay-ropsten.flashbots.net
+```
+
+## Sepolia
+
+Use our Sepolia builder+relay at https://builder-relay-sepolia.flashbots.net:
+
+```
+ ./mev-boost -sepolia -relays https://0x845bd072b7cd566f02faeb0a4033ce9399e42839ced64e8b2adcfc859ed1e8e1a5a293336a49feac6d9a5edb779be53a@builder-relay-sepolia.flashbots.net
 ```
 
 ## Local testnet (privnet)
