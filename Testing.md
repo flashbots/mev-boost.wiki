@@ -35,14 +35,19 @@ openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 References:
 - https://notes.ethereum.org/@launchpad/kiln
 
+```
+mkdir -p ~/workspace/kiln
+cd ~/workspace/kiln
+```
+
 ## Register as a validator
 
-Install [metamask](https://metamask.io/).
+1. Install [metamask](https://metamask.io/).
 
-Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
+2. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
 When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
 
-Add the kiln network to metamask with the following parameters:
+3. Add the kiln network to metamask with the following parameters:
 
 - Network Name: Kiln
 - New RPC URL: https://rpc.kiln.themerge.dev/
@@ -50,11 +55,18 @@ Add the kiln network to metamask with the following parameters:
 - Currenty Symbol: ETH
 - Block Explorer: https://explorer.kiln.themerge.dev/
 
+4. Create your validator keys:
 
 ```
-mkdir -p ~/workspace/kiln
-cd ~/workspace/kiln
+cd ~/workspace
+wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.2.0/staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
+tar xvf staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
+cd staking_deposit-cli-9ab0b05-linux-amd64/
+./deposit new-mnemonic --num_validators 1 --chain kiln
 ```
+
+5. Go to the kiln launchpad and follow the instructions to become a validator: https://kiln.launchpad.ethereum.org/en/
+
 
 ## Teku+Nethermind+mev-boost
 
