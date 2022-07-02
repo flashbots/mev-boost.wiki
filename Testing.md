@@ -6,6 +6,8 @@ We will add instructions for more consensus clients as they complete the Builder
 
 If you want to contribute with guides and testing, please [open an issue](https://github.com/flashbots/mev-boost/issues).
 
+**Make sure that you are only using test ether, test accounts and test passwords. Do not reuse anything from your real accounts. When in doubt, please [ask](https://github.com/flashbots/mev-boost/issues/new)**.
+
 Let's start...
 
 Make a workspace directory:
@@ -159,19 +161,25 @@ cd teku
 ./gradlew installDist
 ```
 
+Prepare the validator keys. These are the keys created when you registered your validator. Teku requires you to put the password to the validator keys in a `.txt` file with the same name as the keystore. And then, to pass the paths as parameters as shown below, replacing `<path-to-keystore.json>:<path-to-password.txt>` with your paths.
+
+More details: https://docs.teku.consensys.net/en/latest/Reference/CLI/CLI-Syntax/#validator-keys
+
+Also note to replace <fee-recepient-eth-address> with the address of your kiln account, to earn test rewards.
+
 Run the validator and beacon nodes:
 
 ```
-./teku/build/install/teku/bin/teku \
+./build/install/teku/bin/teku \
   --data-path "datadir-teku" \
   --network kiln \
   --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
   --ee-endpoint http://localhost:8551 \
   --Xee-version kilnv2 \
-  --ee-jwt-secret-file "~/workspace/secret" \
+  --ee-jwt-secret-file "/home/$USER/workspace/secret" \
   --log-destination console \
-  --validator-keys=validator/keys/validator_888eef.json:validator/passwords/validator_888eef.txt \
-  --validators-proposer-default-fee-recipient=<Enter-eth-address-here> \
+  --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
+  --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
   --Xvalidators-registration-default-enabled=true \
   --Xeb-endpoint="http://127.0.0.1:18550"
 ```
