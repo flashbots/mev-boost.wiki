@@ -35,6 +35,21 @@ openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 References:
 - https://notes.ethereum.org/@launchpad/kiln
 
+## Register as a validator
+
+Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/).
+
+Install metamask.
+
+Add the kiln network to metamask with the following parameters:
+
+- Network Name: Kiln
+- New RPC URL: https://rpc.kiln.themerge.dev/
+- Chain ID: 1337802
+- Currenty Symbol: ETH
+- Block Explorer: https://explorer.kiln.themerge.dev/
+
+
 ```
 mkdir -p ~/workspace/kiln
 cd ~/workspace/kiln
@@ -99,7 +114,20 @@ cd teku
 ./gradlew installDist
 ```
 
-TODO Run validator and beacon
+Run the validator and beacon nodes:
+
+```
+./teku/build/install/teku/bin/teku \
+  --data-path "datadir-teku" \
+  --network kiln \
+  --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
+  --ee-endpoint http://localhost:8551 \
+  --Xee-version kilnv2 \
+  --ee-jwt-secret-file "~/workspace/secret" \
+  --log-destination console \
+  --validator-keys=validator/keys/validator_888eef.json:validator/passwords/validator_888eef.txt \
+  --validators-proposer-default-fee-recipient=<Enter-eth-address-here>
+```
 
 ### mev-boost
 
