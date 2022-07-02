@@ -27,7 +27,7 @@ git clone https://github.com/eth-clients/merge-testnets.git
 Generate a secret:
 
 ```
-openssl rand -hex 32 | tr -d "\n" > ~/workspace/jwtsecret
+openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 ```
 
 # Kiln
@@ -73,7 +73,11 @@ cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
 ```
 
-TODO Run
+Run:
+
+```
+dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.JwtSecretFile=~/workspace/secret
+```
 
 ### Teku
 
