@@ -1,10 +1,21 @@
 All of these steps are for Ubuntu 22.04.
 
+We will add instructions for more consensus clients as they complete the Builder API implementation. Look at the [consensus clients implementation status](https://github.com/flashbots/mev-boost#consensus-clients-implementation-status).
+
+`mev-boost` is independent of the execution client. You can run anyone.
+
+If you want to contribute with guides and testing, please [open an issue](https://github.com/flashbots/mev-boost/issues).
+
+Let's start...
+
 ```
 sudo apt install git
 ```
 
 # Kiln
+
+References:
+- https://notes.ethereum.org/@launchpad/kiln
 
 ```
 mkdir -p ~/workspace/kiln
@@ -17,7 +28,11 @@ openssl rand -hex 32 | tr -d "\n" > ~/workspace/kiln/jwtsecret
 
 ## Teku+Nethermind+mev-boost
 
+Last verified: 2022-07-02
+
 ### Nethermind
+
+Install dotnet:
 
 ```
 wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
@@ -28,10 +43,14 @@ sudo apt update
 sudo apt install dotnet-sdk-6.0
 ```
 
+Install development libraries:
+
 ```
 sudo apt install libsnappy-dev libc6-dev libc6
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.so
 ```
+
+Get the source code and compile:
 
 ```
 cd ~/workspace/kiln
@@ -44,9 +63,13 @@ TODO Run
 
 ### Teku
 
+Install java:
+
 ```
 sudo apt install default-jre
 ```
+
+Get the source code and compile:
 
 ```
 cd ~/workspace/kiln
@@ -59,6 +82,8 @@ TODO Run validator and beacon
 
 ### mev-boost
 
+Install go:
+
 ```
 wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
 sudo rm -rf /usr/local/go 
@@ -66,9 +91,13 @@ sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
 export PATH=$PATH:/usr/local/go/bin
 ```
 
+Install development tools:
+
 ```
 sudo apt install make gcc
 ```
+
+Get the source code and compile:
 
 ```
 cd ~/workspace/kiln
