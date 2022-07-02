@@ -76,6 +76,7 @@ dotnet build Nethermind.sln -c Release
 Run:
 
 ```
+cd Nethermind.Runner
 dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.JwtSecretFile=~/workspace/secret
 ```
 
