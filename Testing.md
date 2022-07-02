@@ -8,8 +8,26 @@ If you want to contribute with guides and testing, please [open an issue](https:
 
 Let's start...
 
+Make a workspace directory:
+
+```
+mkdir -p ~/workspace/
+```
+
 ```
 sudo apt install git
+```
+
+Get the testnet configuration:
+
+```
+git clone https://github.com/eth-clients/merge-testnets.git
+```
+
+Generate a secret:
+
+```
+openssl rand -hex 32 | tr -d "\n" > ~/workspace/jwtsecret
 ```
 
 # Kiln
@@ -20,10 +38,6 @@ References:
 ```
 mkdir -p ~/workspace/kiln
 cd ~/workspace/kiln
-```
-
-```
-openssl rand -hex 32 | tr -d "\n" > ~/workspace/kiln/jwtsecret
 ```
 
 ## Teku+Nethermind+mev-boost
