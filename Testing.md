@@ -39,7 +39,8 @@ References:
 
 Install [metamask](https://metamask.io/).
 
-Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/).
+Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
+When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
 
 Add the kiln network to metamask with the following parameters:
 
