@@ -139,7 +139,7 @@ Run:
 
 ```
 cd Nethermind.Runner
-dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.JwtSecretFile=~/workspace/secret
+dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret
 ```
 
 Make sure that you have opened the TCP and UDP port 30303.
