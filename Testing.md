@@ -72,6 +72,38 @@ cd staking_deposit-cli-9ab0b05-linux-amd64/
 
 Last verified: 2022-07-02
 
+### mev-boost
+
+Install go:
+
+```
+wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go 
+sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
+```
+
+Install development tools:
+
+```
+sudo apt install make gcc
+```
+
+Get the source code and compile:
+
+```
+cd ~/workspace/kiln
+git clone https://github.com/flashbots/mev-boost
+cd mev-boost
+make build
+```
+
+Run:
+
+```
+./mev-boost -kiln -relays https://0xb5246e299aeb782fbc7c91b41b3284245b1ed5206134b0028b81dfb974e5900616c67847c2354479934fc4bb75519ee1@builder-relay-kiln.flashbots.net
+```
+
 ### Nethermind
 
 Install dotnet:
@@ -139,31 +171,7 @@ Run the validator and beacon nodes:
   --ee-jwt-secret-file "~/workspace/secret" \
   --log-destination console \
   --validator-keys=validator/keys/validator_888eef.json:validator/passwords/validator_888eef.txt \
-  --validators-proposer-default-fee-recipient=<Enter-eth-address-here>
-```
-
-### mev-boost
-
-Install go:
-
-```
-wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go 
-sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
-export PATH=$PATH:/usr/local/go/bin
-```
-
-Install development tools:
-
-```
-sudo apt install make gcc
-```
-
-Get the source code and compile:
-
-```
-cd ~/workspace/kiln
-git clone https://github.com/flashbots/mev-boost
-cd mev-boost
-make build
+  --validators-proposer-default-fee-recipient=<Enter-eth-address-here> \
+  --Xvalidators-registration-default-enabled=true \
+  --Xeb-endpoint="http://127.0.0.1:18550"
 ```
