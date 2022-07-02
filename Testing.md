@@ -37,9 +37,9 @@ References:
 
 ## Register as a validator
 
-Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/).
+Install [metamask](https://metamask.io/).
 
-Install metamask.
+Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/).
 
 Add the kiln network to metamask with the following parameters:
 
