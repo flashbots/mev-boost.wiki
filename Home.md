@@ -26,6 +26,9 @@ Relays:
 * https://builder-relay-ropsten.flashbots.net
 * https://builder-relay-sepolia.flashbots.net
 
+
+Relay status page: https://0xpanoramix.github.io/flashbots-boost-status/
+
 ---
 
 # For Implementers
