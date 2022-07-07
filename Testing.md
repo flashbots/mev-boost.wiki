@@ -168,9 +168,7 @@ More details: https://docs.teku.consensys.net/en/latest/Reference/CLI/CLI-Syntax
 
 Also note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards.
 
-Run the validator and beacon nodes.
-
-In kiln:
+Run the validator and beacon nodes in kiln:
 
 ```
 ./build/install/teku/bin/teku \
