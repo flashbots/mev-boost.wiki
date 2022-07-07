@@ -33,9 +33,19 @@ Generate a secret:
 openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 ```
 
+Get the key generator:
+
+``
+cd ~/workspace
+wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.2.0/staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
+tar xvf staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
+```
+
 Install [metamask](https://metamask.io/).
 
-# Register as a validator in Kiln
+# Register as a validator
+
+## In kiln
 
 1. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
 When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
@@ -51,14 +61,29 @@ When the funds are low, this requires an ENS domain. If you don't have one, [ask
 3. Create your validator keys:
 
 ```
-cd ~/workspace
-wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.2.0/staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
-tar xvf staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
-cd staking_deposit-cli-9ab0b05-linux-amd64/
+cd ~/workspace/staking_deposit-cli-9ab0b05-linux-amd64/
 ./deposit new-mnemonic --num_validators 1 --chain kiln
+mv validator_keys validator_keys-kiln
 ```
 
 4. Go to the kiln launchpad and follow the instructions to become a validator: https://kiln.launchpad.ethereum.org/en/
+
+## In ropsten
+
+1. Get ropsten ether from the [faucet](https://faucet.paradigm.xyz/). 
+If you don't have a twitter account, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
+
+2. Connect your metamast to the ropsten network.
+
+3. Create your validator keys:
+
+```
+cd ~/workspace/staking_deposit-cli-9ab0b05-linux-amd64/
+./deposit new-mnemonic --num_validators 1 --chain ropsten
+mv validator_keys validator_keys-ropsten
+```
+
+4. Go to the ropsten launchpad and follow the instructions to become a validator: https://ropsten.launchpad.ethereum.org/en/
 
 # mev-boost
 
