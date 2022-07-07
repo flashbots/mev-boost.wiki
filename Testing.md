@@ -271,7 +271,7 @@ go run ./cmd/beacon-chain/... \
 
 To do: run a validator.
 
-## Run in ropsten:
+## Run in ropsten
 
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
 
