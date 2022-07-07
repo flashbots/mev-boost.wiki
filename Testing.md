@@ -35,7 +35,7 @@ openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 
 Get the key generator:
 
-``
+```
 cd ~/workspace
 wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.2.0/staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
 tar xvf staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
