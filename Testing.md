@@ -14,6 +14,7 @@ Make a workspace directory:
 
 ```
 mkdir -p ~/workspace/
+cd ~/workspace/
 ```
 
 ```
@@ -23,7 +24,7 @@ sudo apt install git
 Get the testnet configuration:
 
 ```
-git clone https://github.com/eth-clients/merge-testnets.git
+git clone https://github.com/eth-clients/merge-testnets
 ```
 
 Generate a secret:
@@ -182,35 +183,40 @@ Run the validator and beacon nodes in kiln:
 
 Last verified: 2022-07-06
 
+Known issues:
+- https://github.com/prysmaticlabs/prysm/issues/8072#issuecomment-1169746714
+
 [Install go](#go).
 
 Install libraries and development tools:
 
 ```
-sudo apt install cmake libssl-dev libgmp-dev libtinfo5 libprotoc-dev
+sudo apt install cmake libssl-dev libgmp-dev libtinfo5 libprotoc-dev g++
 go install github.com/bazelbuild/bazelisk@latest
 export PATH=$PATH:~/go/bin
 ```
 
-Get the source code and compile:
+Get the source code:
 
 ```
 cd ~/workspace
 git clone -b develop https://github.com/prysmaticlabs/prysm.git
 cd prysm
-bazelisk build //beacon-chain:beacon-chain
-bazelisk build //validator:validator
 ```
 
-cd prysm
-bazel run //beacon-chain -- \
---genesis-state $genesis_state_path \
---datadir $db_path  \
---http-web3provider=$execution_server  \
---execution-provider=http://localhost:8551  \
---chain-config-file=$config_path \
---bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk
---jwt-secret=/home/$USER/workspace/secret
+Run in Kiln:
+
+```
+go run ./cmd/beacon-chain/... \
+  --genesis-state=/home/$USER/workspace/merge-testnets/kiln/genesis.ssz \
+  --datadir=datadir-prysm  \
+  --http-web3provider=http://localhost:8545  \
+  --execution-provider=http://localhost:8551  \
+  --chain-config-file=/home/$USER/workspace/merge-testnets/kiln/config.yaml \
+  --bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk \
+  --jwt-secret=/home/$USER/workspace/secret \
+  --http-mev-relay=http://127.0.0.1:18550
+```
 
 # Common requirements
 
