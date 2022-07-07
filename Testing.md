@@ -1,9 +1,5 @@
 All of these steps are for Ubuntu 22.04.
 
-We will add instructions for more consensus clients as they complete the Builder API implementation. Look at the [consensus clients implementation status](https://github.com/flashbots/mev-boost#consensus-clients-implementation-status).
-
-`mev-boost` is independent of the execution client. You can run anyone.
-
 If you want to contribute with guides and testing, please [open an issue](https://github.com/flashbots/mev-boost/issues).
 
 **Make sure that you are only using test ether, test accounts and test passwords. Do not reuse anything from your real accounts. When in doubt, please [ask](https://github.com/flashbots/mev-boost/issues/new)**.
@@ -118,7 +114,11 @@ Run in ropsten:
  ./mev-boost -ropsten -relays https://0xb124d80a00b80815397b4e7f1f05377ccc83aeeceb6be87963ba3649f1e6efa32ca870a88845917ec3f26a8e2aa25c77@builder-relay-ropsten.flashbots.net
 ```
 
-# Nethermind
+# Run an execution client
+
+`mev-boost` is independent of the execution client. You can run anyone.
+
+## Nethermind
 
 Last verified: 2022-07-02
 
@@ -169,7 +169,11 @@ cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
 dotnet run -c Release -- --config ropsten --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret --Merge.TerminalTotalDifficulty 100000000000000000000000 
 ```
 
-# Teku
+# Run a consensus client
+
+We will add instructions for more consensus clients as they complete the Builder API implementation. Look at the [consensus clients implementation status](https://github.com/flashbots/mev-boost#consensus-clients-implementation-status).
+
+## Teku
 
 Known issues:
 - https://github.com/ConsenSys/teku/issues/5885
@@ -227,7 +231,7 @@ Run the validator and beacon nodes in ropsten:
   --Xeb-endpoint="http://127.0.0.1:18550"
 ```
 
-# Prysm
+## Prysm
 
 Last verified: 2022-07-06
 
@@ -251,7 +255,7 @@ git clone -b develop https://github.com/prysmaticlabs/prysm.git
 cd prysm
 ```
 
-## Run in kiln
+### Run in kiln
 
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
 
@@ -271,7 +275,7 @@ go run ./cmd/beacon-chain/... \
 
 To do: run a validator.
 
-## Run in ropsten
+### Run in ropsten
 
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
 
