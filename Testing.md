@@ -67,14 +67,8 @@ cd staking_deposit-cli-9ab0b05-linux-amd64/
 
 Last verified: 2022-07-02
 
-Install go:
 
-```
-wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go 
-sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
-export PATH=$PATH:/usr/local/go/bin
-```
+[Install go](#go).
 
 Install development tools:
 
@@ -183,4 +177,23 @@ Run the validator and beacon nodes in kiln:
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
   --Xvalidators-registration-default-enabled=true \
   --Xeb-endpoint="http://127.0.0.1:18550"
+```
+
+# Prysm
+
+git clone -b develop https://github.com/prysmaticlabs/prysm.git
+
+# Common requirements
+
+## Go
+
+For prysm and mev-boost.
+
+Install go:
+
+```
+wget https://go.dev/dl/go1.18.3.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go 
+sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
+export PATH=$PATH:/usr/local/go/bin
 ```
