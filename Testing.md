@@ -32,24 +32,18 @@ Generate a secret:
 openssl rand -hex 32 | tr -d "\n" > ~/workspace/secret
 ```
 
-# Kiln
+Install [metamask](https://metamask.io/).
+
+# Register as a validator in Kiln
 
 References:
 - https://notes.ethereum.org/@launchpad/kiln
 
-```
-mkdir -p ~/workspace/kiln
-cd ~/workspace/kiln
-```
 
-## Register as a validator
-
-1. Install [metamask](https://metamask.io/).
-
-2. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
+1. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
 When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
 
-3. Add the kiln network to metamask with the following parameters:
+2. Add the kiln network to metamask with the following parameters:
 
 - Network Name: Kiln
 - New RPC URL: https://rpc.kiln.themerge.dev/
@@ -57,7 +51,7 @@ When the funds are low, this requires an ENS domain. If you don't have one, [ask
 - Currenty Symbol: ETH
 - Block Explorer: https://explorer.kiln.themerge.dev/
 
-4. Create your validator keys:
+3. Create your validator keys:
 
 ```
 cd ~/workspace
@@ -67,14 +61,11 @@ cd staking_deposit-cli-9ab0b05-linux-amd64/
 ./deposit new-mnemonic --num_validators 1 --chain kiln
 ```
 
-5. Go to the kiln launchpad and follow the instructions to become a validator: https://kiln.launchpad.ethereum.org/en/
+4. Go to the kiln launchpad and follow the instructions to become a validator: https://kiln.launchpad.ethereum.org/en/
 
-
-## Teku+Nethermind+mev-boost
+# mev-boost
 
 Last verified: 2022-07-02
-
-### mev-boost
 
 Install go:
 
@@ -94,19 +85,24 @@ sudo apt install make gcc
 Get the source code and compile:
 
 ```
-cd ~/workspace/kiln
+cd ~/workspace
 git clone https://github.com/flashbots/mev-boost
 cd mev-boost
 make build
 ```
 
-Run:
+Run in kiln:
 
 ```
 ./mev-boost -kiln -relays https://0xb5246e299aeb782fbc7c91b41b3284245b1ed5206134b0028b81dfb974e5900616c67847c2354479934fc4bb75519ee1@builder-relay-kiln.flashbots.net
 ```
 
-### Nethermind
+# Nethermind
+
+Last verified: 2022-07-02
+
+Known issues:
+- https://github.com/NethermindEth/nethermind/issues/4239
 
 Install dotnet:
 
@@ -126,10 +122,12 @@ sudo apt install libsnappy-dev libc6-dev libc6
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.so
 ```
 
+## Kiln
+
 Get the source code and compile:
 
 ```
-cd ~/workspace/kiln
+cd ~/workspace
 git clone --recursive -b kiln https://github.com/NethermindEth/nethermind
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
@@ -144,7 +142,10 @@ dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.JwtSecre
 
 Make sure that you have opened the TCP and UDP port 30303.
 
-### Teku
+# Teku
+
+Known issues:
+- https://github.com/ConsenSys/teku/issues/5885
 
 Install java:
 
@@ -155,7 +156,7 @@ sudo apt install default-jre
 Get the source code and compile:
 
 ```
-cd ~/workspace/kiln
+cd ~/workspace
 git clone https://github.com/ConsenSys/teku
 cd teku
 ./gradlew installDist
@@ -165,9 +166,11 @@ Prepare the validator keys. These are the keys created when you registered your 
 
 More details: https://docs.teku.consensys.net/en/latest/Reference/CLI/CLI-Syntax/#validator-keys
 
-Also note to replace <fee-recepient-eth-address> with the address of your kiln account, to earn test rewards.
+Also note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards.
 
-Run the validator and beacon nodes:
+Run the validator and beacon nodes.
+
+In kiln:
 
 ```
 ./build/install/teku/bin/teku \
