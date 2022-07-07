@@ -251,7 +251,7 @@ git clone -b develop https://github.com/prysmaticlabs/prysm.git
 cd prysm
 ```
 
-Run in Kiln:
+Run in kiln:
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
 
 ```
@@ -267,6 +267,20 @@ go run ./cmd/beacon-chain/... \
 ```
 
 To do: run a validator.
+
+Run in ropsten:
+(note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
+
+```
+go run ./cmd/beacon-chain/... \
+  --ropsten \
+  --genesis-state=/home/$USER/workspace/merge-testnets/ropsten/genesis.ssz \
+  --datadir=datadir-prysm-ropsten  \
+  --http-web3provider=http://localhost:8551  \
+  --jwt-secret=/home/$USER/workspace/secret \
+  --suggested-fee-recipient=<fee-recepient-eth-address> \
+  --http-mev-relay=http://127.0.0.1:18550
+```
 
 # Common requirements
 
