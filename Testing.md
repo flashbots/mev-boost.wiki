@@ -284,7 +284,7 @@ Run a beacon node:
 ```
 go run ./cmd/beacon-chain/... \
   --ropsten \
-  --genesis-state=/home/$USER/workspace/merge-testnets/ropsten/genesis.ssz \
+  --genesis-state=/home/$USER/workspace/merge-testnets/ropsten-beacon-chain/genesis.ssz \
   --datadir=datadir-prysm-ropsten  \
   --http-web3provider=http://localhost:8551  \
   --jwt-secret=/home/$USER/workspace/secret \
