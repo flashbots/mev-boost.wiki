@@ -251,8 +251,11 @@ git clone -b develop https://github.com/prysmaticlabs/prysm.git
 cd prysm
 ```
 
-Run in kiln:
+## Run in kiln
+
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
+
+Run a beacon node:
 
 ```
 go run ./cmd/beacon-chain/... \
@@ -268,8 +271,11 @@ go run ./cmd/beacon-chain/... \
 
 To do: run a validator.
 
-Run in ropsten:
+## Run in ropsten:
+
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
+
+Run a beacon node:
 
 ```
 go run ./cmd/beacon-chain/... \
@@ -281,6 +287,14 @@ go run ./cmd/beacon-chain/... \
   --suggested-fee-recipient=<fee-recepient-eth-address> \
   --http-mev-relay=http://127.0.0.1:18550
 ```
+
+Import the validator keys:
+
+```
+go run ./cmd/validator/... accounts import --keys-dir=/home/$USER/workspace/staking_deposit-cli-9ab0b05-linux-amd64/validator_keys-ropsten --ropsten
+```
+
+To do: run a validator.
 
 # Common requirements
 
