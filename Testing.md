@@ -240,7 +240,6 @@ Install libraries and development tools:
 
 ```
 sudo apt install cmake libssl-dev libgmp-dev libtinfo5 libprotoc-dev g++
-go install github.com/bazelbuild/bazelisk@latest
 export PATH=$PATH:~/go/bin
 ```
 
