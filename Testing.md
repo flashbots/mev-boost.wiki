@@ -37,10 +37,6 @@ Install [metamask](https://metamask.io/).
 
 # Register as a validator in Kiln
 
-References:
-- https://notes.ethereum.org/@launchpad/kiln
-
-
 1. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
 When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
 
@@ -91,6 +87,12 @@ Run in kiln:
 ./mev-boost -kiln -relays https://0xb5246e299aeb782fbc7c91b41b3284245b1ed5206134b0028b81dfb974e5900616c67847c2354479934fc4bb75519ee1@builder-relay-kiln.flashbots.net
 ```
 
+Run in ropsten:
+
+```
+ ./mev-boost -ropsten -relays https://0xb124d80a00b80815397b4e7f1f05377ccc83aeeceb6be87963ba3649f1e6efa32ca870a88845917ec3f26a8e2aa25c77@builder-relay-ropsten.flashbots.net
+```
+
 # Nethermind
 
 Last verified: 2022-07-02
@@ -116,25 +118,31 @@ sudo apt install libsnappy-dev libc6-dev libc6
 sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.so
 ```
 
-## Kiln
-
 Get the source code and compile:
 
 ```
-cd ~/workspace
+mkdir -p ~/workspace/kiln
+cd ~/workspace/kiln
 git clone --recursive -b kiln https://github.com/NethermindEth/nethermind
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
 ```
 
-Run:
+Make sure that you have opened the TCP and UDP port 30303.
+
+Run in kiln:
 
 ```
 cd Nethermind.Runner
 dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
 ```
 
-Make sure that you have opened the TCP and UDP port 30303.
+Run in ropsten:
+
+```
+cd Nethermind.Runner
+dotnet run -c Release -- --config ropsten --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret --Merge.TerminalTotalDifficulty 100000000000000000000000 
+```
 
 # Teku
 
@@ -166,11 +174,27 @@ Run the validator and beacon nodes in kiln:
 
 ```
 ./build/install/teku/bin/teku \
-  --data-path "datadir-teku" \
+  --data-path "datadir-teku-kiln" \
   --network kiln \
   --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
   --ee-endpoint http://localhost:8551 \
   --Xee-version kilnv2 \
+  --ee-jwt-secret-file "/home/$USER/workspace/secret" \
+  --log-destination console \
+  --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
+  --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
+  --Xvalidators-registration-default-enabled=true \
+  --Xeb-endpoint="http://127.0.0.1:18550"
+```
+
+Run the validator and beacon nodes in ropsten:
+
+```
+./build/install/teku/bin/teku \
+  --data-path "datadir-teku-ropsten" \
+  --network ropsten \
+  --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
+  --ee-endpoint http://localhost:8551 \
   --ee-jwt-secret-file "/home/$USER/workspace/secret" \
   --log-destination console \
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
@@ -235,3 +259,8 @@ sudo rm -rf /usr/local/go
 sudo tar -C /usr/local -xzf go1.18.3.linux-amd64.tar.gz
 export PATH=$PATH:/usr/local/go/bin
 ```
+
+# References
+
+- https://notes.ethereum.org/@launchpad/kiln
+- https://notes.ethereum.org/@launchpad/ropsten
