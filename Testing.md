@@ -219,6 +219,8 @@ go run ./cmd/beacon-chain/... \
   --http-mev-relay=http://127.0.0.1:18550
 ```
 
+To do: run a validator.
+
 # Common requirements
 
 ## Go
