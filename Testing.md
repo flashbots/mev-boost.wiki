@@ -67,7 +67,6 @@ cd staking_deposit-cli-9ab0b05-linux-amd64/
 
 Last verified: 2022-07-02
 
-
 [Install go](#go).
 
 Install development tools:
@@ -181,7 +180,37 @@ Run the validator and beacon nodes in kiln:
 
 # Prysm
 
+Last verified: 2022-07-06
+
+[Install go](#go).
+
+Install libraries and development tools:
+
+```
+sudo apt install cmake libssl-dev libgmp-dev libtinfo5 libprotoc-dev
+go install github.com/bazelbuild/bazelisk@latest
+export PATH=$PATH:~/go/bin
+```
+
+Get the source code and compile:
+
+```
+cd ~/workspace
 git clone -b develop https://github.com/prysmaticlabs/prysm.git
+cd prysm
+bazelisk build //beacon-chain:beacon-chain
+bazelisk build //validator:validator
+```
+
+cd prysm
+bazel run //beacon-chain -- \
+--genesis-state $genesis_state_path \
+--datadir $db_path  \
+--http-web3provider=$execution_server  \
+--execution-provider=http://localhost:8551  \
+--chain-config-file=$config_path \
+--bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk
+--jwt-secret=/home/$USER/workspace/secret
 
 # Common requirements
 
