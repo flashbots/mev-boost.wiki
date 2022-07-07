@@ -133,14 +133,14 @@ Make sure that you have opened the TCP and UDP port 30303.
 Run in kiln:
 
 ```
-cd Nethermind.Runner
+cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
 dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
 ```
 
 Run in ropsten:
 
 ```
-cd Nethermind.Runner
+cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
 dotnet run -c Release -- --config ropsten --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret --Merge.TerminalTotalDifficulty 100000000000000000000000 
 ```
 
@@ -193,7 +193,6 @@ Run the validator and beacon nodes in ropsten:
 ./build/install/teku/bin/teku \
   --data-path "datadir-teku-ropsten" \
   --network ropsten \
-  --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
   --ee-endpoint http://localhost:8551 \
   --ee-jwt-secret-file "/home/$USER/workspace/secret" \
   --log-destination console \
