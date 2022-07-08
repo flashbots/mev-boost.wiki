@@ -175,6 +175,7 @@ We will add instructions for more consensus clients as they complete the Builder
 
 ## Teku
 
+Status: https://github.com/flashbots/mev-boost/issues/156
 Known issues:
 - https://github.com/ConsenSys/teku/issues/5885
 
@@ -236,6 +237,7 @@ Run the validator and beacon nodes in ropsten:
 
 Last verified: 2022-07-06
 
+Status: https://github.com/flashbots/mev-boost/issues/158
 Known issues:
 - https://github.com/prysmaticlabs/prysm/issues/8072#issuecomment-1169746714
 
