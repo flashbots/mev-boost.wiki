@@ -148,7 +148,7 @@ Get the source code and compile:
 ```
 mkdir -p ~/workspace/kiln
 cd ~/workspace/kiln
-git clone --recursive -b kiln https://github.com/NethermindEth/nethermind
+git clone --recursive https://github.com/NethermindEth/nethermind
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
 ```
