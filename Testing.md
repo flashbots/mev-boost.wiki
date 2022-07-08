@@ -299,9 +299,14 @@ Import the validator keys:
 go run ./cmd/validator/... accounts import --keys-dir=/home/$USER/workspace/staking_deposit-cli-9ab0b05-linux-amd64/validator_keys-ropsten --ropsten
 ```
 
-To do: run a validator.
+Run a validator node:
 
-enable-validator-registration
+```
+go run ./cmd/validator/... \
+  --ropsten \
+  --enable-validator-registration \
+  --suggested-fee-recipient=<fee-recepient-eth-address>
+```
 
 # Common requirements
 
