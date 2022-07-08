@@ -228,7 +228,8 @@ Run the validator and beacon nodes in ropsten:
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
   --Xvalidators-registration-default-enabled=true \
-  --Xeb-endpoint="http://127.0.0.1:18550"
+  --Xeb-endpoint="http://127.0.0.1:18550" \
+  --Xnetwork-total-terminal-difficulty-override=100000000000000000000000
 ```
 
 ## Prysm
@@ -299,6 +300,8 @@ go run ./cmd/validator/... accounts import --keys-dir=/home/$USER/workspace/stak
 ```
 
 To do: run a validator.
+
+enable-validator-registration
 
 # Common requirements
 
