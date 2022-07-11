@@ -331,3 +331,5 @@ export PATH=$PATH:/usr/local/go/bin
 
 - https://notes.ethereum.org/@launchpad/kiln
 - https://notes.ethereum.org/@launchpad/ropsten
+- https://hackmd.io/@prysmaticlabs/BJeinxFsq
+- https://hackmd.io/@StefanBratanov/BkMlo1RO9
