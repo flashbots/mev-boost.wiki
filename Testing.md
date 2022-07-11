@@ -43,8 +43,7 @@ Install [metamask](https://metamask.io/).
 
 ## In kiln
 
-1. Get kiln ether from the [faucet](https://faucet.kiln.themerge.dev/). 
-When the funds are low, this requires an ENS domain. If you don't have one, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
+1. Get kiln test ether. See [Where to get test ether?](https://github.com/flashbots/mev-boost/issues/199)
 
 2. Add the kiln network to metamask with the following parameters:
 
@@ -66,8 +65,7 @@ mv validator_keys validator_keys-kiln
 
 ## In ropsten
 
-1. Get ropsten ether from the [faucet](https://faucet.paradigm.xyz/). 
-If you don't have a twitter account, [ask us for some test ether opening an issue](https://github.com/flashbots/mev-boost/issues/new).
+1. Get ropsten test ether. See [Where to get test ether?](https://github.com/flashbots/mev-boost/issues/199) 
 
 2. Connect your metamast to the ropsten network.
 
