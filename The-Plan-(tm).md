@@ -32,7 +32,7 @@
 
 #### 7. Test with kiln, ropsten (maybe hive, kurtosis). 
 
-:hourglass_flowing_sand: in progress, Flashbots builder on Kiln and Ropsten is up and running.
+:heavy_check_mark: Flashbots builder on Kiln and Ropsten is up and running.
 
 [Milestone: end-to-end-ready. Expected deadline, end of june]
 
