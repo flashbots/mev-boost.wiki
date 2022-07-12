@@ -9,7 +9,7 @@ https://lido.fi/
 ## research.lido.fi
 
 - [Research: MEV-Boost for Lido validators](https://research.lido.fi/t/research-mev-boost-for-lido-validators/2333)
-- [[[Proposal] Optimal MEV Policy for Lido](https://research.lido.fi/t/proposal-optimal-mev-policy-for-lido/2489)](https://research.lido.fi/t/proposal-optimal-mev-policy-for-lido/2489)
+- [[Proposal] Optimal MEV Policy for Lido](https://research.lido.fi/t/proposal-optimal-mev-policy-for-lido/2489)](https://research.lido.fi/t/proposal-optimal-mev-policy-for-lido/2489)
 
 ## Technical docs
 
