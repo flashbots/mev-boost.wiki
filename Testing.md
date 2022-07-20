@@ -216,8 +216,8 @@ Run the validator and beacon nodes in kiln:
   --log-destination console \
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
-  --Xvalidators-registration-default-enabled=true \
-  --Xeb-endpoint="http://127.0.0.1:18550"
+  --validators-builder-registration-default-enabled=true \
+  --builder-endpoint="http://127.0.0.1:18550"
 ```
 
 Run the validator and beacon nodes in ropsten:
@@ -231,8 +231,8 @@ Run the validator and beacon nodes in ropsten:
   --log-destination console \
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
-  --Xvalidators-registration-default-enabled=true \
-  --Xeb-endpoint="http://127.0.0.1:18550" \
+  --validators-builder-registration-default-enabled=true \
+  --builder-endpoint="http://127.0.0.1:18550" \
   --Xnetwork-total-terminal-difficulty-override=100000000000000000000000
 ```
 
