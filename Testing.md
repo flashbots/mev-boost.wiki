@@ -340,6 +340,28 @@ cd lighthouse
 make
 ```
 
+## Lodestar
+
+(In progress)
+
+Install nodejs:
+
+```
+curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
+sudo apt install nodejs
+sudo corepack enable
+```
+
+Get the source code and compile:
+
+```
+cd ~/workspace
+git clone https://github.com/chainsafe/lodestar
+cd lodestar
+yarn install --ignore-optional
+yarn run build
+```
+
 # Common requirements
 
 ## Go
