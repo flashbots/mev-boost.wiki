@@ -314,6 +314,32 @@ go run ./cmd/validator/... \
   --suggested-fee-recipient=<fee-recepient-eth-address>
 ```
 
+## Lighthouse
+
+(in progress)
+
+Install libraries and development tools:
+
+```
+sudo apt install -y git gcc g++ make cmake pkg-config llvm-dev libclang-dev clang curl
+```
+
+Install rust:
+
+```
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+source "$HOME/.cargo/env"
+```
+
+Get the source code and compile:
+
+```
+cd ~/workspace
+git clone -b builder-api https://github.com/sigp/lighthouse.git
+cd lighthouse
+make
+```
+
 # Common requirements
 
 ## Go
