@@ -175,6 +175,8 @@ We will add instructions for more consensus clients as they complete the Builder
 
 ## Teku
 
+Last verified: 2022-07-19
+
 Status: https://github.com/flashbots/mev-boost/issues/156
 
 Known issues:
