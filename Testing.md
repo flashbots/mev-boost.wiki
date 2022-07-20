@@ -83,7 +83,7 @@ mv validator_keys validator_keys-ropsten
 
 # mev-boost
 
-Last verified: 2022-07-02
+Last verified: 2022-07-19
 
 [Install go](#go).
 
@@ -120,7 +120,7 @@ Run in ropsten:
 
 ## Nethermind
 
-Last verified: 2022-07-02
+Last verified: 2022-07-19
 
 Known issues:
 - https://github.com/NethermindEth/nethermind/issues/4239
@@ -128,6 +128,7 @@ Known issues:
 Install dotnet:
 
 ```
+cd ~/workspace
 wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
 sudo dpkg -i packages-microsoft-prod.deb
 sudo apt update
@@ -146,8 +147,7 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/libdl.so.2 /usr/lib/x86_64-linux-gnu/libdl.
 Get the source code and compile:
 
 ```
-mkdir -p ~/workspace/kiln
-cd ~/workspace/kiln
+cd ~/workspace/
 git clone --recursive https://github.com/NethermindEth/nethermind
 cd nethermind/src/Nethermind
 dotnet build Nethermind.sln -c Release
