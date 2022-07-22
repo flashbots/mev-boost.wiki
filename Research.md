@@ -44,8 +44,9 @@ Here we collect resources and pointers to topics related to MEV in proof-of-stak
 
 # Open questions
 
-- [Unconditional payments](https://github.com/flashbots/mev-boost/issues/109)
 - [Late block proposal](https://github.com/flashbots/mev-boost/issues/111)
 - [Header and bid publicly accessible](https://github.com/flashbots/mev-boost/issues/112)
 - [Transaction cancellation](https://github.com/flashbots/mev-boost/issues/113)
 - [Relays gossiping payloads between each other & multiple relays with the same payload](https://github.com/flashbots/mev-boost/issues/122)
+- [Distributed Block-Building](https://github.com/flashbots/mev-boost/issues/139)
+- [CrLists in mev-boost](https://github.com/flashbots/mev-boost/issues/215)
