@@ -201,7 +201,7 @@ Prepare the validator keys. These are the keys created when you registered your 
 
 More details: https://docs.teku.consensys.net/en/latest/Reference/CLI/CLI-Syntax/#validator-keys
 
-Also note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards.
+Also note to replace <fee-recepient-eth-address> with the address of your test account for validators-proposer-default-fee-recipient in order to earn test rewards.
 
 Run the validator and beacon nodes in kiln:
 
