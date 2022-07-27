@@ -373,7 +373,7 @@ Run the beacon node:
 Run the validator node:
 
 ```
-./lodestar validator --network kiln --defaultFeeRecipient 0x1c3274EfB8cD9fEB2fdb435b36F09d4ab8Af5B33 --builder.enabled --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
+./lodestar validator --network kiln --defaultFeeRecipient <fee-recepient-eth-address> --builder.enabled --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
 ```
 
 # Common requirements
