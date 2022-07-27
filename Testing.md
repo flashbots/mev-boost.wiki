@@ -362,6 +362,20 @@ yarn install --ignore-optional
 yarn run build
 ```
 
+### Run in Kiln
+
+Run the beacon node:
+
+```
+./lodestar beacon --network --builder.enabled --builder.urls http://127.0.0.1:18550 --jwt-secret=/home/$USER/workspace/secret                              
+```
+
+Run the validator node:
+
+```
+./lodestar validator --network kiln --defaultFeeRecipient 0x1c3274EfB8cD9fEB2fdb435b36F09d4ab8Af5B33 --builder.enabled --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
+```
+
 # Common requirements
 
 ## Go
