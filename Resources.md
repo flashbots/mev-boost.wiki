@@ -24,3 +24,8 @@
 - [https://tools.ietf.org/id/draft-boneh-bls-signature-00.txt](https://tools.ietf.org/id/draft-boneh-bls-signature-00.txt)
 - SSZ
   - [https://www.simpleserialize.com/](https://www.simpleserialize.com/) - online serializer/deserializer / HTR generator
+
+
+## Videos
+
+- [A preview of MEV and mev-boost for validators with Remy, Yorick and Ladislaus](https://www.youtube.com/watch?v=sZYJiLxp9ow)
