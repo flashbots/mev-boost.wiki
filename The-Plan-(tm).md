@@ -26,11 +26,11 @@
 
 #### 6. Audit the version of mev-boost implementing the builder API v0.1.0.
 
-:hourglass_flowing_sand: [in progress](https://github.com/flashbots/mev-boost/issues/161).
+:heavy_check_mark: https://github.com/flashbots/mev-boost/pull/223
 
 [Milestone: merge-ready.]
 
-#### 7. Test with kiln, ropsten (maybe hive, kurtosis). 
+#### 7. Test with kiln and ropsten. 
 
 :heavy_check_mark: Flashbots builder on Kiln and Ropsten is up and running.
 
@@ -52,18 +52,28 @@ See also the consensus client implementation status table here: https://github.c
 
 [Milestone: big-extras. Expected deadline, end of july]
 
-#### 11. Add a second independent builder. [Expected deadline, end of july]
+#### 11. Add a second independent builder. [Expected deadline, mid august]
 
-#### 12. Explore the options for decentralization of the builders. [Expected deadline, august]
+#### 12. Explore the options for decentralization of the builders. [Expected deadline, september]
 
-#### 13. Explore the options for decentralization of the orderflow. [Expected deadline, august]
+#### 13. Explore the options for decentralization of the orderflow. [Expected deadline, october]
 
-#### 14. Audit
+#### 14. Second audit
 
-[Milestone: safe-merge. Expected deadline, september]
+https://github.com/flashbots/mev-boost/issues/224
 
-#### 15. [...]
+[Milestone: safer-merge. Expected deadline, september]
 
-#### 16. Magic. [daily during sunset :sun_with_face:]
+#### 15. Implement a relay monitor
+
+[Milestone: safer-merge. Expected deadline, september]
+
+#### 16. Circuit breaker in consensus clients
+
+[Milestone: safer-merge. Expected deadline, september]
+
+#### 17. [...]
+
+#### 18. Magic. [daily during sunset :sun_with_face:]
  
-#### 17. In protocol PBS. [Expected deadline, 2023]
+#### 19. In protocol PBS. [Expected deadline, 2023]
