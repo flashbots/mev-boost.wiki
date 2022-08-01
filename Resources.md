@@ -16,6 +16,9 @@
 - Consensus spec: [https://github.com/ethereum/consensus-specs](https://github.com/ethereum/consensus-specs)
 - Annotated Eth2 spec: [https://eth2book.info/altair/contents](https://eth2book.info/altair/contents)
 
+## Staking
+- [Understanding Eth2 Slashing Preventative Measures](https://www.bloxstaking.com/blog/ethereum-2-0/understanding-eth2-slashing-preventative-measures/)
+
 ## BLS
 
 - BLS Introduction:
