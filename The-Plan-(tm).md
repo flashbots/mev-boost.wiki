@@ -62,15 +62,15 @@ See also the consensus client implementation status table here: https://github.c
 
 https://github.com/flashbots/mev-boost/issues/224
 
-[Milestone: safer-merge. Expected deadline, september]
+[Milestone: [safer-merge](https://github.com/flashbots/mev-boost/milestone/7). Expected deadline, september]
 
 #### 15. Implement a relay monitor
 
-[Milestone: safer-merge. Expected deadline, september]
+[Milestone: [safer-merge](https://github.com/flashbots/mev-boost/milestone/7). Expected deadline, september]
 
 #### 16. Circuit breaker in consensus clients
 
-[Milestone: safer-merge. Expected deadline, september]
+[Milestone: [safer-merge](https://github.com/flashbots/mev-boost/milestone/7). Expected deadline, september]
 
 #### 17. [...]
 
