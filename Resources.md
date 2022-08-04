@@ -1,6 +1,7 @@
 ## General
 
 * [The Hitchhiker's Guide to Ethereum](https://members.delphidigital.io/reports/the-hitchhikers-guide-to-ethereum/) - very good technical introduction
+* [MEV Driven Centralization in Ethereum: Part 1](https://simbro.medium.com/mev-driven-centralization-in-ethereum-ec829a214f18)
 
 ## PBS & mev-boost
 
