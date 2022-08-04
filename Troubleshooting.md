@@ -13,4 +13,7 @@ time="2022-08-04T07:57:50Z" level=warning msg="error calling registerValidator o
 **Solution:**
 - configure a smaller validatorRegistration bucket size on the beacon node (instead of sending up to 1k at once, try with 500)
 - higher mev-boost request timeout - eg. 3.5s: `-request-timeout 3500`
-## 
+
+# Other issues
+
+Please create an issue for it here: https://github.com/flashbots/mev-boost/issues/new
