@@ -11,6 +11,7 @@ time="2022-08-04T07:57:50Z" level=warning msg="error calling registerValidator o
 * Slow connections from server to the relay might take more than 2 seconds to establish the connection and send the data
 
 **Solution:**
+- ensure your server has good connectivity (and bandwidth) to the US
 - configure a smaller validatorRegistration bucket size on the beacon node (instead of sending up to 1k at once, try with 500)
 - higher mev-boost request timeout - eg. 3.5s: `-request-timeout 3500`
 
