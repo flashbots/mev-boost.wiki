@@ -1,10 +1,19 @@
-# 502 errors in `registerValidator` request
+# `registerValidator` errors
+
+Probably shows up in mev-boost logs as 502 errors in `registerValidator` request.
+
+### logs contain `not a known validator`
+
+This means the relay doesn't know about this validator. 
+
+Steps to resolve:
+
+* Make sure you can find the validator like this: https://prater.beaconcha.in/validator/0x982dd72a5e4fd203113e309dacd5268c3d84c4404425deec858e26dc2e982e3ff17f1f412881664fe0f18c9a0d17632f
+* If the validator is found in prater.beaconcha.in, then create a Github issue with the beaconcha.in link and the mev-boost logs
+
+### logs contain `context deadline exceeded`
 
 Might look similar to this in the logs:
-
-```
-time="2022-08-04T07:57:50Z" level=warning msg="error calling registerValidator on relay" error="Post \"https://builder-relay-goerli-sf6.flashbots.net/eth/v1/builder/validators\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)" method=registerValidator module=service numRegistrations=1000 ua=Go-http-client/1.1 url="https://builder-relay-goerli-sf6.flashbots.net/eth/v1/builder/validators"
-```
 
 * This means that the the request didn't finish in time until the mev-boost request timeout expires.
 * Sending 1k validator registrations is about 500KB of data
