@@ -373,6 +373,25 @@ Run the validator node:
 ./lodestar validator --network kiln --defaultFeeRecipient <fee-recepient-eth-address> --builder.enabled --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
 ```
 
+## Nimbus
+
+(In progress)
+
+Install development tools:
+
+```
+sudo apt install build-essential
+```
+
+Get the source code and compile:
+
+```
+cd ~/workspace
+git clone https://github.com/status-im/nimbus-eth2 --branch unstable
+cd nimbus-eth2
+make -j4 nimbus_beacon_node
+```
+
 # Common requirements
 
 ## Go
