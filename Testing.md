@@ -120,10 +120,7 @@ Run in ropsten:
 
 ## Nethermind
 
-Last verified: 2022-07-19
-
-Known issues:
-- https://github.com/NethermindEth/nethermind/issues/4239
+Last verified: 2022-08-10
 
 Install dotnet:
 
