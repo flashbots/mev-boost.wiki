@@ -52,7 +52,7 @@ Install [metamask](https://metamask.io/).
 - Network Name: Kiln
 - New RPC URL: https://rpc.kiln.themerge.dev/
 - Chain ID: 1337802
-- Currenty Symbol: ETH
+- Currenty Symbol: kilnETH
 - Block Explorer: https://explorer.kiln.themerge.dev/
 
 3. Create your validator keys:
