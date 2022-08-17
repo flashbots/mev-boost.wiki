@@ -25,7 +25,7 @@ Relays:
 * https://builder-relay-kiln.flashbots.net
 * https://builder-relay-ropsten.flashbots.net
 * https://builder-relay-sepolia.flashbots.net
-
+* https://builder-relay-goerli.flashbots.net
 
 Relay status page: https://0xpanoramix.github.io/flashbots-boost-status/
 
