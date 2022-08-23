@@ -4,7 +4,7 @@ If you want to contribute with guides and testing, please [open an issue](https:
 
 **Make sure that you are only using test ether, test accounts and test passwords. Do not reuse anything from your real accounts. When in doubt, please [ask](https://github.com/flashbots/mev-boost/issues/new)**.
 
-We will add instructions for more consensus clients as they complete the Builder API implementation. Look at the [consensus clients implementation status](https://github.com/flashbots/mev-boost#consensus-clients-implementation-status).
+We will add instructions for more consensus clients as they complete the Builder API implementation.
 
 Let's start...
 
