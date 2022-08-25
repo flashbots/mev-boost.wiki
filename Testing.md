@@ -146,18 +146,11 @@ dotnet build Nethermind.sln -c Release
 
 Make sure that you have opened the TCP and UDP port 30303.
 
-Run in kiln:
+Run in goerli:
 
 ```
 cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
-dotnet run -c Release -- --config kiln --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
-```
-
-Run in ropsten:
-
-```
-cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
-dotnet run -c Release -- --config ropsten --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret --Merge.TerminalTotalDifficulty 100000000000000000000000 
+dotnet run -c Release -- --config goerli --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
 ```
 
 # Run a consensus client
