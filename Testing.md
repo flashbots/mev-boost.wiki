@@ -120,18 +120,12 @@ Run in ropsten:
 
 ## Nethermind
 
-Last verified: 2022-08-10
+Last verified: 2022-08-125
 
 Install dotnet:
 
 ```
-cd ~/workspace
-wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
-sudo dpkg -i packages-microsoft-prod.deb
-sudo apt update
-sudo apt install apt-transport-https
-sudo apt update
-sudo apt install dotnet-sdk-6.0
+sudo apt install dotnet6
 ```
 
 Install development libraries:
