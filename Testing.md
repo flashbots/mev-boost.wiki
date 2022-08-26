@@ -1,4 +1,4 @@
-All of these steps are for Ubuntu 22.04.
+All of these steps are for Ubuntu 22.04 in the goerli test network.
 
 If you want to contribute with guides and testing, please [open an issue](https://github.com/flashbots/mev-boost/issues).
 
@@ -35,51 +35,27 @@ Get the key generator:
 
 ```
 cd ~/workspace
-wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.2.0/staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
-tar xvf staking_deposit-cli-9ab0b05-linux-amd64.tar.gz
+wget https://github.com/ethereum/staking-deposit-cli/releases/download/v2.3.0/staking_deposit-cli-76ed782-linux-amd64.tar.gz
+tar xvf staking_deposit-cli-76ed782-linux-amd64.tar.gz
 ```
 
 Install [metamask](https://metamask.io/).
 
 # Register as a validator
 
-## In kiln
+1. Get goerli test ether. See [Where to get test ether?](https://github.com/flashbots/mev-boost/issues/199)
 
-1. Get kiln test ether. See [Where to get test ether?](https://github.com/flashbots/mev-boost/issues/199)
-
-2. Add the kiln network to metamask with the following parameters:
-
-- Network Name: Kiln
-- New RPC URL: https://rpc.kiln.themerge.dev/
-- Chain ID: 1337802
-- Currenty Symbol: kilnETH
-- Block Explorer: https://explorer.kiln.themerge.dev/
+2. Connect your metamast to the goerli network.
 
 3. Create your validator keys:
 
 ```
-cd ~/workspace/staking_deposit-cli-9ab0b05-linux-amd64/
-./deposit new-mnemonic --num_validators 1 --chain kiln
-mv validator_keys validator_keys-kiln
+cd ~/workspace/staking_deposit-cli-76ed782-linux-amd64
+./deposit new-mnemonic --num_validators 1 --chain goerli
+mv validator_keys validator_keys-goerli
 ```
 
-4. Go to the kiln launchpad and follow the instructions to become a validator: https://kiln.launchpad.ethereum.org/en/
-
-## In ropsten
-
-1. Get ropsten test ether. See [Where to get test ether?](https://github.com/flashbots/mev-boost/issues/199) 
-
-2. Connect your metamast to the ropsten network.
-
-3. Create your validator keys:
-
-```
-cd ~/workspace/staking_deposit-cli-9ab0b05-linux-amd64/
-./deposit new-mnemonic --num_validators 1 --chain ropsten
-mv validator_keys validator_keys-ropsten
-```
-
-4. Go to the ropsten launchpad and follow the instructions to become a validator: https://ropsten.launchpad.ethereum.org/en/
+4. Go to the goreli launchpad and follow the instructions to become a validator: https://goerli.launchpad.ethereum.org/en/
 
 # mev-boost
 
