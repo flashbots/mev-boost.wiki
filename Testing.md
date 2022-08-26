@@ -130,7 +130,7 @@ We will add instructions for more consensus clients as they complete the Builder
 
 ## Teku
 
-Last verified: 2022-07-19
+Last verified: 2022-08-26
 
 Status: https://github.com/flashbots/mev-boost/issues/156
 
@@ -158,15 +158,13 @@ More details: https://docs.teku.consensys.net/en/latest/Reference/CLI/CLI-Syntax
 
 Also note to replace <fee-recepient-eth-address> with the address of your test account for validators-proposer-default-fee-recipient in order to earn test rewards.
 
-Run the validator and beacon nodes in kiln:
+Run the validator and beacon nodes:
 
 ```
 ./build/install/teku/bin/teku \
-  --data-path "datadir-teku-kiln" \
-  --network kiln \
-  --p2p-discovery-bootnodes "enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk" \
-  --ee-endpoint http://localhost:8551 \
-  --Xee-version kilnv2 \
+  --data-path "datadir-teku-goerli" \
+  --network goerli \
+  --eth1-endpoint=http://localhost:8545 \
   --ee-jwt-secret-file "/home/$USER/workspace/secret" \
   --log-destination console \
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
