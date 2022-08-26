@@ -164,29 +164,13 @@ Run the validator and beacon nodes:
 ./build/install/teku/bin/teku \
   --data-path "datadir-teku-goerli" \
   --network goerli \
-  --eth1-endpoint=http://localhost:8545 \
+  --ee-endpoint=http://localhost:8551 \
   --ee-jwt-secret-file "/home/$USER/workspace/secret" \
   --log-destination console \
   --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
   --validators-builder-registration-default-enabled=true \
   --builder-endpoint="http://127.0.0.1:18550"
-```
-
-Run the validator and beacon nodes in ropsten:
-
-```
-./build/install/teku/bin/teku \
-  --data-path "datadir-teku-ropsten" \
-  --network ropsten \
-  --ee-endpoint http://localhost:8551 \
-  --ee-jwt-secret-file "/home/$USER/workspace/secret" \
-  --log-destination console \
-  --validator-keys=<path-to-keystore.json>:<path-to-password.txt> \
-  --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
-  --validators-builder-registration-default-enabled=true \
-  --builder-endpoint="http://127.0.0.1:18550" \
-  --Xnetwork-total-terminal-difficulty-override=100000000000000000000000
 ```
 
 ## Prysm
