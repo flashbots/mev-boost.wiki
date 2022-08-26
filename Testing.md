@@ -171,6 +171,7 @@ Run the validator and beacon nodes:
   --validators-proposer-default-fee-recipient=<fee-recepient-eth-address> \
   --validators-builder-registration-default-enabled=true \
   --builder-endpoint="http://127.0.0.1:18550"
+  --initial-state=https://goerli.checkpoint-sync.ethdevops.io/eth/v2/debug/beacon/states/finalized
 ```
 
 ## Prysm
