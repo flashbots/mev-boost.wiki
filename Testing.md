@@ -176,12 +176,16 @@ Run the validator and beacon nodes:
 
 ## Prysm
 
-Last verified: 2022-07-06
+Last verified: 2022-09-07
 
 Status: https://github.com/flashbots/mev-boost/issues/158
 
-Known issues:
-- https://github.com/prysmaticlabs/prysm/issues/8072#issuecomment-1169746714
+Get the 
+
+```
+cd ~/workspace
+git clone https://github.com/eth-clients/eth2-networks
+```
 
 [Install go](#go).
 
@@ -190,29 +194,31 @@ Install libraries and development tools:
 ```
 sudo apt install cmake libssl-dev libgmp-dev libtinfo5 libprotoc-dev g++
 export PATH=$PATH:~/go/bin
+go install github.com/bazelbuild/bazelisk
 ```
 
-Get the source code:
+Get the source code and compile:
 
 ```
 cd ~/workspace
 git clone -b develop https://github.com/prysmaticlabs/prysm.git
 cd prysm
+bazelisk build //cmd/beacon-chain:beacon-chain --config=release
+bazelisk build //cmd/validator:validator --config=release
 ```
 
-### Run in kiln
+### Run in goerli
 
 (note to replace <fee-recepient-eth-address> with the address of your test account, to earn test rewards)
 
 Run a beacon node:
 
 ```
-go run ./cmd/beacon-chain/... \
-  --genesis-state=/home/$USER/workspace/merge-testnets/kiln/genesis.ssz \
+bazelisk run //beacon-chain --config=release -- \
+  --prater \
+  --genesis-state=/home/$USER/workspace/eth2-networks/shared/prater/genesis.ssz \
   --datadir=datadir-prysm-kiln  \
-  --http-web3provider=http://localhost:8551  \
-  --chain-config-file=/home/$USER/workspace/merge-testnets/kiln/config.yaml \
-  --bootstrap-node=enr:-Iq4QMCTfIMXnow27baRUb35Q8iiFHSIDBJh6hQM5Axohhf4b6Kr_cOCu0htQ5WvVqKvFgY28893DHAg8gnBAXsAVqmGAX53x8JggmlkgnY0gmlwhLKAlv6Jc2VjcDI1NmsxoQK6S-Cii_KmfFdUJL2TANL3ksaKUnNXvTCv1tLwXs0QgIN1ZHCCIyk \
+  --execution-endpoint=http://localhost:8551  \
   --jwt-secret=/home/$USER/workspace/secret \
   --suggested-fee-recipient=<fee-recepient-eth-address> \
   --http-mev-relay=http://127.0.0.1:18550
@@ -255,6 +261,8 @@ go run ./cmd/validator/... \
 ## Lighthouse
 
 (in progress)
+
+Last verified: 2022-09-07
 
 Install libraries and development tools:
 
