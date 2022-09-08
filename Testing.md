@@ -55,7 +55,7 @@ cd ~/workspace/staking_deposit-cli-76ed782-linux-amd64
 mv validator_keys validator_keys-goerli
 ```
 
-4. Go to the goreli launchpad and follow the instructions to become a validator: https://goerli.launchpad.ethereum.org/en/
+4. Go to the goerli launchpad and follow the instructions to become a validator: https://goerli.launchpad.ethereum.org/en/
 
 # mev-boost
 
@@ -121,7 +121,7 @@ Run in goerli:
 
 ```
 cd ~/workspace/nethermind/src/Nethermind/Nethermind.Runner
-dotnet run -c Release -- --config goerli --JsonRpc.Host=0.0.0.0 --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
+dotnet run -c Release -- --config goerli --HealthChecks.Enabled true --JsonRpc.Enabled true --JsonRpc.JwtSecretFile=/home/$USER/workspace/secret 
 ```
 
 # Run a consensus client
