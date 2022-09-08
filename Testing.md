@@ -224,6 +224,13 @@ bazelisk run //beacon-chain --config=release -- \
   --http-mev-relay=http://127.0.0.1:18550
 ```
 
+Register the validator keys:
+
+```
+bazelisk run //validator:validator -- \
+  accounts import --keys-dir=/home/$USER/workspace/staking_deposit-cli-76ed782-linux-amd64/validator_keys-goerli/
+```
+
 To do: run a validator. See https://github.com/prysmaticlabs/prysm/issues/11001
 
 ### Run in ropsten
