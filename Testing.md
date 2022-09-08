@@ -59,7 +59,7 @@ mv validator_keys validator_keys-goerli
 
 # mev-boost
 
-Last verified: 2022-08-26
+Last verified: 2022-09-07
 
 [Install go](#go).
 
@@ -91,7 +91,7 @@ Run:
 
 ## Nethermind
 
-Last verified: 2022-08-25
+Last verified: 2022-09-07
 
 Install dotnet:
 
@@ -130,7 +130,7 @@ We will add instructions for more consensus clients as they complete the Builder
 
 ## Teku
 
-Last verified: 2022-08-26
+Last verified: 2022-09-07
 
 Status: https://github.com/flashbots/mev-boost/issues/156
 
