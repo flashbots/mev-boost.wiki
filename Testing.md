@@ -315,18 +315,18 @@ yarn install --ignore-optional
 yarn run build
 ```
 
-### Run in Kiln
+### Run in Goerli
 
 Run the beacon node:
 
 ```
-./lodestar beacon --network --builder.enabled --builder.urls http://127.0.0.1:18550 --jwt-secret=/home/$USER/workspace/secret                              
+./lodestar beacon --network --builder --builder.urls http://127.0.0.1:18550 --jwt-secret=/home/$USER/workspace/secret                              
 ```
 
 Run the validator node:
 
 ```
-./lodestar validator --network kiln --defaultFeeRecipient <fee-recepient-eth-address> --builder.enabled --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
+./lodestar validator --network goerli --suggestedFeeRecipient <fee-recepient-eth-address> --builder --importKeystoresPath <path-to-keystore.json> --importKeystoresPassword <path-to-password.txt>
 ```
 
 ## Nimbus
