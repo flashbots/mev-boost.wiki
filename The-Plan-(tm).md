@@ -4,7 +4,7 @@
 
 #### 2. Write a basic specification that is conservative, centralized, and trusted.
   
-:heavy_check_mark: [Specification v0.2](https://github.com/flashbots/mev-boost/blob/main/docs/specification.md)
+:heavy_check_mark: Specification v0.2
 
 #### 3. Move the API to Ethereum specs, polish and make it ready to be implemented.
 
