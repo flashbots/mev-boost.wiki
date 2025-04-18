@@ -1,34 +1,65 @@
-Welcome to the mev-boost wiki ❤️ 
+# 🤝 Partnership Opportunity: Launching a MEV Bot Together
 
-The sidebar on the right links to various subpages 👉 
+![MEV Bot Screenshot](https://tokenist.com/wp-content/uploads/2023/05/Screenshot-2023-05-01-165353-1024x427.png)
+
+We’re looking for a motivated and reliable partner to help launch a fully functional **MEV (Miner Extractable Value) trading bot** on Ethereum or compatible chains.
+
+> 💡 If you're passionate about blockchain automation, DeFi, or yield strategies — read on.
 
 ---
 
-* https://boost.flashbots.net
-* mev-boost usage: https://github.com/flashbots/mev-boost#usage
+## 🚀 What We’re Building
 
-Specs
+We’re finalizing the setup of a sophisticated MEV bot that:
 
-* [Flashbots Relay API docs](https://flashbots.notion.site/Relay-API-Spec-5fb0819366954962bc02e81cb33840f5)
-* [Builder Specs](https://github.com/ethereum/builder-specs) ([live](https://ethereum.github.io/builder-specs/))
-* [Beacon APIs](https://github.com/ethereum/beacon-APIs/blob/master/apis/validator/register_validator.yaml) ([live](https://ethereum.github.io/beacon-APIs/#/Validator/registerValidator))
-* [Consensus Specs](https://github.com/ethereum/consensus-specs)
+- Identifies profitable arbitrage, sandwich, and back-running opportunities.
+- Submits private transactions via Flashbots or MEV-Boost.
+- Supports multi-chain deployment (Ethereum mainnet, Arbitrum, BSC, and more).
+- Built with modular logic in **Node.js**/**Python**, integrated with **Web3**, **ethers.js**, and **bundler RPCs**.
 
-Tooling
+---
 
-* https://github.com/flashbots/mev-boost ([Docker image](https://hub.docker.com/r/flashbots/mev-boost))
-* https://github.com/flashbots/mev-boost-relay (code for the Flashbots relay)
-* https://github.com/flashbots/go-boost-utils
-* https://github.com/flashbots/boost-geth-builder
-* https://github.com/ralexstokes/mev-rs
-* https://github.com/protolambda/mergemock
+## 👤 Who We're Looking For
 
-Diagrams:
+We’re searching for someone who can bring **either technical value or liquidity**. You might be:
 
-* [Service integration diagram](https://raw.githubusercontent.com/flashbots/mev-boost/main/docs/mev-boost-integration-overview.png)
-* [API sequence diagram](https://github.com/flashbots/mev-boost/blob/main/docs/block-proposal.png)
+- A developer interested in working on advanced MEV logic.
+- A liquidity provider looking to put idle ETH to work.
+- A marketer or growth hacker who can bring traffic, nodes, or Flashbots partnerships.
+- An anon with a great network, ready to co-launch.
 
-Relays:
+**We're especially open to builders, but capital-only partners are also welcome.**
 
-* List of relays is available at https://boost.flashbots.net
-* Relay status page: https://0xpanoramix.github.io/flashbots-boost-status/
+---
+
+## 💰 Profit Sharing
+
+We’ll work out a fair rev-share agreement depending on what you bring to the table. Fully transparent. All transactions logged. No games.
+
+---
+
+## 🧠 What We Bring
+
+- Core codebase of the bot.
+- Access to private RPC endpoints and bundlers.
+- Scripts for simulation and mempool scanning.
+- Basic frontend dashboard (optional).
+- Experience deploying stealth contracts and testing strategies.
+
+---
+
+## ✅ Requirements
+
+- Willingness to collaborate and respect trust-based anonymity.
+- Basic understanding of Ethereum and MEV landscape.
+- Telegram/Signal communication preferred.
+- Optional: GitHub activity or code samples.
+
+---
+
+## 📬 How to Apply
+
+**Contact - https://2no.co/mevproject**
+
+*Spots are extremely limited — currently one slot left for a founding partner.*
+
